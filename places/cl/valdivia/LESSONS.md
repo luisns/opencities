@@ -32,3 +32,6 @@ and put the first three models back with `npm run landmark` if their shapes chan
   - **On the south side the outlines sit about 3 m forward and 4 m to the side of the walls in the photos.** We kept the map's outlines and moved the windows along. On the north side they fit within about 2 m.
   - **Fronts that face south are always in the shade,** so their colors are brightened by eye.
   - **Recent buildings stay plain,** because of the exception for buildings in public places above.
+- **The buildings around the Plaza de la República come from ordinary photos,** because no 360-degree photo was taken there. Run `node site/scripts/art/valdivia-plaza-buildings.mjs places/cl/valdivia` after changing a number.
+  - **The positions of the 2022 dashcam photos on Mapillary are about 15 m too far south.** Known corners on the map put them right. Until then every height came out too large.
+  - **Shops change their fronts.** A photo from 2012 shows columns and a gable on Galería Centro Nuevo. In 2024 they were gone.
