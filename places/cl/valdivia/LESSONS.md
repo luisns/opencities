@@ -35,3 +35,4 @@ and put the first three models back with `npm run landmark` if their shapes chan
 - **The buildings around the Plaza de la República come from ordinary photos,** because no 360-degree photo was taken there. Run `node site/scripts/art/valdivia-plaza-buildings.mjs places/cl/valdivia` after changing a number.
   - **The positions of the 2022 dashcam photos on Mapillary are about 15 m too far south.** Known corners on the map put them right. Until then every height came out too large.
   - **Shops change their fronts.** A photo from 2012 shows columns and a gable on Galería Centro Nuevo. In 2024 they were gone.
+- **On Arauco, the street photos lie several meters from their real spots,** up to 7 m too far south at the east end. A wall is at the right distance when the ground below it lies about 1.8 m under the camera.
