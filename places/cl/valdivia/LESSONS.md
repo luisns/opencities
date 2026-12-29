@@ -36,3 +36,4 @@ and put the first three models back with `npm run landmark` if their shapes chan
   - **The positions of the 2022 dashcam photos on Mapillary are about 15 m too far south.** Known corners on the map put them right. Until then every height came out too large.
   - **Shops change their fronts.** A photo from 2012 shows columns and a gable on Galería Centro Nuevo. In 2024 they were gone.
 - **On Arauco, the street photos lie several meters from their real spots,** up to 7 m too far south at the east end. A wall is at the right distance when the ground below it lies about 1.8 m under the camera.
+- **Along the Costanera by Calle-Calle bridge, the street photos sit 8 to 9 m too far south of the map's outlines.** Three photographers on three dates agree. Move them first, or a photo shows the house next door.
