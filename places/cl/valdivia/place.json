@@ -228,6 +228,12 @@
       "license": "Copernicus Sentinel data terms (free, full and open)",
       "url": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
       "used": "Aerial photos"
+    },
+    {
+      "name": "luisns",
+      "license": "MIT",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/valdivia-promenade.mjs",
+      "used": "Shape of Paseo Costanera, riverside square"
     }
   ]
 }

@@ -5,6 +5,7 @@ import { area, boxOf, inside, insideOf, middle, project, simplify, tidy } from "
 import { groundFrom, knownBridges, shapeBridge } from "./bridges.mjs";
 import { readExtract, wholeWater } from "./extract.mjs";
 // What only some cities ask for is looked up here, so a new option never touches the long lines below.
+import { modelPiersIn } from "./records.mjs";
 import { arcadesIn, drawsPaths, everyTreeIn, joinsHouses, lawnsIn, mostTreesIn, raisesRails, serviceStreetsIn, squareBlocks, stonesIn, stonyGraves, treePlacementIn } from "./records.mjs";
 import { lighterBlocks } from "./records.mjs";
 import { lighter } from "./blocks.mjs";
@@ -477,6 +478,7 @@ export function buildScene({ center, reach, kind, map, hills = null, bridges = [
   if (stones) for (const p of parts) p[6] = stones[p[6]] ?? p[6];
 
   // Ground.
+  const ownPiers = modelPiersIn(center);
   const meadows = new Set(), roads = [], green = [], slopes = [], woods = [], water = [], islands = [], piers = [], drivable = [], mappedTrees = [], peaks = [], streams = [], flows = [];
   /** The meadows and lakes that the map cuts out of a forest, by the forest's outline. */
   const clearings = new Map();
@@ -503,7 +505,7 @@ export function buildScene({ center, reach, kind, map, hills = null, bridges = [
     else if (t.leisure || t.landuse) { const n = green.length; put(green, e, 80); if (t.landuse === "meadow") for (const r of green.slice(n)) meadows.add(r); }
     else if (leafy && t.natural === "scrub") put(woods, e, 1600);
     else if (HILLSIDE.test(t.natural ?? "")) put(slopes, e, 80);
-    else if (t.man_made === "pier") put(piers, e, 20);
+    else if (t.man_made === "pier") { if (!ownPiers.has(e.id)) put(piers, e, 20); }
     else if (t.waterway) { if (t.tunnel) continue; if (kind === "park" || drawsFalls(center)) flows.push(line(e.geometry)); const w = number(t.width) ?? (t.waterway === "river" ? 12 : 2.5); if (w > 5 || kind === "park") for (const l of clipLine(line(e.geometry), h)) streams.push([w, ...simplify(l, 2).flat()]); }
     else if (walked(e)) { if (isOpen(e, known, p)) drivable.push(asWalked(e)); }
     else if (t.highway && isOpen(e, known, p) && t.area !== "yes") { const w = ROADS[t.highway] ?? PATHS[t.highway]; if (ROADS[t.highway] || t.highway === "rail") { if (t.highway !== "rail" || !replaced.has(`w${e.id}`)) drivable.push(e); continue; } for (const l of clipLine(line(e.geometry), h)) roads.push([w, ...simplify(l, 1.2).flat()]); }

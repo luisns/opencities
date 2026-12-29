@@ -1,14 +1,16 @@
 import { bareGround, GEDTM, townGround } from "../gedtm.mjs";
-import { METERS } from "../geo.mjs";
+import { METERS, inside } from "../geo.mjs";
 import { addTops, openTops, withTops } from "../openbuildings.mjs";
 import { overturePieces } from "../overture.mjs";
 import { unmapped } from "../rio.mjs";
 
 const lineOf = (b) => (b.geometry ?? b.members?.filter((m) => m.role === "outer").flatMap((m) => m.geometry ?? []) ?? []).filter(Boolean).map((q) => [q.lon, q.lat]);
 
+/** Footprints from a satellite that are a building of the map a few meters off: the craft market on the Costanera. */
+const DOUBLES = [[-39.815116, -73.248625]];
 /** Houses that the map lacks, and Google's satellite heights of 2023 for every building without a height or floors on the map. */
 async function roofs(buildings, box, { say }) {
-  const pieces = unmapped(await overturePieces(box, say), buildings.map(lineOf).filter((l) => l.length > 3));
+  const pieces = unmapped(await overturePieces(box, say), buildings.map(lineOf).filter((l) => l.length > 3)).filter((h) => !DOUBLES.some(([lat, lon]) => inside([lon, lat], h.ring)));
   say("Reading building heights from Google's Open Buildings 2.5D Temporal...");
   // The files count meters from the south, so the zone says so too.
   const at = await openTops({ manifest: "97_EPSG_32718_2023_06_30.json", zone: "18 +south" }, box);
@@ -21,8 +23,29 @@ const ground = async (...o) => { const at = await townGround(...o); return (lat,
 
 /** The Costanera's promenade stands on a wall beside the river, which the ground heights blur into a slope. Its height over the water is estimated from photos. */
 const QUAY = 3.7;
-/** The Costanera climbs north from the bridge Pedro de Valdivia. The ground heights slope across it there, so the street gets a level surface of its own: [latitude, longitude, meters above the sea], estimated from photos and from the ground around it. */
-const CLIMB = [[-39.811788, -73.247752, 4.7], [-39.811688, -73.247705, 4.7], [-39.811591, -73.247661, 5.2], [-39.811435, -73.247524, 6.2], [-39.81126, -73.247372, 7.0]], HALF = 13, FADE = 12;
+/** North of the bridge Pedro de Valdivia the street comes down from its level under the bridge to that of the riverside square: [latitude, longitude, meters above the sea], estimated from photos. */
+const CLIMB = [[-39.811788, -73.247752, 4.7], [-39.811688, -73.247705, 4.7], [-39.811591, -73.247661, 4.5], [-39.811435, -73.247524, 4], [-39.81126, -73.247372, 3.7]], HALF = 13, FADE = 12;
+/** From there to the bridge Calle-Calle, the promenade and the street behind it lie level beside the river, while the ground heights slope into the water. The river's edge and the middle of the street are OpenStreetMap's. */
+const SHORE = [[-39.811123, -73.247491], [-39.811038, -73.247666], [-39.810355, -73.24711], [-39.809771, -73.246362], [-39.809556, -73.246268], [-39.809511, -73.246485], [-39.809416, -73.246397], [-39.809506, -73.245999], [-39.809345, -73.245812], [-39.809138, -73.245543], [-39.809035, -73.245356], [-39.808909, -73.245093], [-39.808846, -73.244783], [-39.808824, -73.244491], [-39.808824, -73.244093], [-39.808846, -73.243777], [-39.808878, -73.243672], [-39.809026, -73.243315], [-39.81022, -73.240661], [-39.811918, -73.237889], [-39.812147, -73.237562], [-39.812408, -73.237357]];
+const STREET = [[-39.811595, -73.247666], [-39.811074, -73.24721], [-39.810795, -73.246941], [-39.810589, -73.246719], [-39.810472, -73.246567], [-39.809933, -73.245923], [-39.809681, -73.245701], [-39.809529, -73.245654], [-39.80943, -73.245584], [-39.809313, -73.245467], [-39.809196, -73.245292], [-39.809107, -73.245093], [-39.809035, -73.244777], [-39.808981, -73.244462], [-39.808963, -73.244263], [-39.808963, -73.244076], [-39.809017, -73.243795], [-39.809143, -73.243514], [-39.809322, -73.243128], [-39.809556, -73.24259], [-39.809789, -73.242064], [-39.810095, -73.241386], [-39.810346, -73.240848], [-39.810697, -73.24024], [-39.811083, -73.239632], [-39.811873, -73.238333], [-39.812251, -73.237737], [-39.812601, -73.237316]];
+/** Where the wall ends, counted along SHORE. Beyond it a green bank with stones goes down to the water. */
+const WALLED = 4, BANK = { foot: 1.9, wide: 6 }, KERB = 8, INLAND = 22;
+const LEVEL = [...SHORE, ...STREET.toReversed()];
+const nearest = (line, lat, lon) => {
+  const kx = METERS * Math.cos((lat * Math.PI) / 180); let best = { off: Infinity, at: 0 };
+  for (let i = 1; i < line.length; i++) {
+    const [ax, ay, bx, by] = [line[i - 1], line[i]].flatMap(([a, b]) => [(b - lon) * kx, (a - lat) * METERS]), dx = bx - ax, dy = by - ay, t = Math.max(0, Math.min(1, -(ax * dx + ay * dy) / (dx * dx + dy * dy || 1))), off = Math.hypot(ax + dx * t, ay + dy * t);
+    if (off < best.off) best = { off, at: i - 1 + t };
+  }
+  return best;
+};
+/** The ground at a spot beside the river, where the ground heights say `z`. */
+export function riverside(lat, lon, z) {
+  const river = nearest(SHORE, lat, lon), back = inside([lon, lat], LEVEL.map(([a, b]) => [b, a])) ? 0 : Math.max(0, nearest(STREET, lat, lon).off - KERB), much = Math.max(0, 1 - back / INLAND);
+  if (!much) return z;
+  const level = river.at < WALLED ? QUAY : Math.min(QUAY, BANK.foot + ((QUAY - BANK.foot) * river.off) / BANK.wide);
+  return level + (z - level) * (1 - much * much * (3 - 2 * much));
+}
 /** The street's height at a spot and how much it counts there, from 0 to 1. It fades out toward the upper end, where the ground takes over. */
 export function costanera(lat, lon) {
   const kx = METERS * Math.cos((lat * Math.PI) / 180), line = CLIMB.map(([a, b, up]) => [(b - lon) * kx, (a - lat) * METERS, up]);
@@ -34,22 +57,33 @@ export function costanera(lat, lon) {
   }
   return best.off < HALF ? best : { up: 0, much: 0 };
 }
+/** The ground along the whole promenade, on both sides of the bridge. North of it the bank may lie lower than the wall. */
+export function quay(lat, lon, z) {
+  const street = costanera(lat, lon), up = riverside(lat, lon, z), high = up + (street.up - up) * street.much;
+  return up === z ? Math.max(QUAY, high) : high;
+}
 async function promenade([lat, lon], half) {
   const kx = METERS * Math.cos((lat * Math.PI) / 180), far = half + 60, at = await bareGround([lat - far / METERS, lon - far / kx, lat + far / METERS, lon + far / kx]);
   return (x, y) => {
-    const here = [lat + y / METERS, lon + x / kx], z = at(...here), street = costanera(...here);
-    return z === null ? undefined : Math.max(QUAY, z + (street.up - z) * street.much);
+    const here = [lat + y / METERS, lon + x / kx], z = at(...here);
+    return z === null ? undefined : quay(...here, z);
   };
 }
 
 // Valdivia, a low city between rivers and wetlands. No open laser scan covers it.
 export default {
   box: [-39.95, -73.4, -39.7, -73.1], roofs, hilly: true, ground, groundSource: GEDTM,
-  finer: { spots: [[-39.817532, -73.249603, 45], [-39.81705, -73.249331, 45], [-39.816526, -73.249189, 45], [-39.816089, -73.249087, 45], [-39.815603, -73.249025, 45], [-39.815163, -73.249076, 45], [-39.814629, -73.248975, 45], [-39.814101, -73.24884, 45], [-39.813572, -73.248704, 45], [-39.813048, -73.248538, 45], [-39.812529, -73.248347, 45], [-39.812011, -73.248157, 45], [-39.811559, -73.247815, 45]], read: promenade,
+  finer: { spots: [[-39.817532, -73.249603, 45], [-39.81705, -73.249331, 45], [-39.816526, -73.249189, 45], [-39.816089, -73.249087, 45], [-39.815603, -73.249025, 45], [-39.815163, -73.249076, 45], [-39.814629, -73.248975, 45], [-39.814101, -73.24884, 45], [-39.813572, -73.248704, 45], [-39.813048, -73.248538, 45], [-39.812529, -73.248347, 45], [-39.812011, -73.248157, 45], [-39.811559, -73.247815, 45],
+      // North of the bridge.
+      [-39.811123, -73.247491, 60], [-39.810808, -73.247478, 60], [-39.810442, -73.247181, 60], [-39.810121, -73.24681, 60], [-39.809814, -73.246416, 60], [-39.809518, -73.24645, 60], [-39.809498, -73.246038, 60], [-39.809214, -73.245643, 60], [-39.808957, -73.245195, 60], [-39.808837, -73.244662, 60], [-39.808824, -73.244102, 60], [-39.808922, -73.243564, 60], [-39.809134, -73.243075, 60], [-39.809352, -73.242591, 60], [-39.80957, -73.242107, 60], [-39.809788, -73.241622, 60], [-39.810006, -73.241138, 60], [-39.810224, -73.240654, 60], [-39.810493, -73.240215, 60], [-39.810762, -73.239776, 60], [-39.811031, -73.239338, 60], [-39.8113, -73.238899, 60], [-39.811569, -73.23846, 60], [-39.811837, -73.238021, 60], [-39.812121, -73.237599, 60]], read: promenade,
     // The river market's level floor, then the river beside the promenade, from OpenStreetMap's shore to the middle.
     basins: [{ up: 3.9, corners: [[-39.812492, -73.248118], [-39.813203, -73.248373], [-39.813168, -73.248536], [-39.812458, -73.248282]] }, { up: RIVER, corners: [[-39.818054, -73.249759], [-39.817542, -73.249619], [-39.81747, -73.249502], [-39.816868, -73.249256], [-39.81659, -73.249221], [-39.816104, -73.248976], [-39.816086, -73.249104], [-39.81561, -73.248976], [-39.815583, -73.249151], [-39.815188, -73.249104], [-39.815188, -73.249081], [-39.814631, -73.248976], [-39.81349, -73.248683], [-39.813158, -73.248578], [-39.811757, -73.248064], [-39.811577, -73.24783], [-39.811397, -73.247678], [-39.811182, -73.247514], [-39.811119, -73.247491], [-39.810607, -73.248531], [-39.811505, -73.249233], [-39.812853, -73.249584], [-39.814469, -73.249935], [-39.815997, -73.250286], [-39.818054, -73.25087]] },
+      // The river north and east of the bridge.
+      { up: RIVER, corners: [[-39.811123, -73.247491], [-39.811038, -73.247666], [-39.810355, -73.24711], [-39.809771, -73.246362], [-39.809556, -73.246268], [-39.809511, -73.246485], [-39.809416, -73.246397], [-39.809506, -73.245999], [-39.809345, -73.245812], [-39.809138, -73.245543], [-39.809035, -73.245356], [-39.808909, -73.245093], [-39.808846, -73.244783], [-39.808824, -73.244491], [-39.808824, -73.244093], [-39.808846, -73.243777], [-39.808878, -73.243672], [-39.809026, -73.243315], [-39.81022, -73.240661], [-39.811918, -73.237889], [-39.812147, -73.237562], [-39.812408, -73.237357], [-39.811505, -73.235959], [-39.80881, -73.240053], [-39.807373, -73.243561], [-39.808091, -73.246602], [-39.810337, -73.248122], [-39.810607, -73.248531]] },
       // The Costanera runs level under the first span of the bridge Pedro de Valdivia. Its height is estimated from photos.
-      { up: 4.7, corners: [[-39.811762, -73.248068], [-39.811658, -73.247933], [-39.811636, -73.247816], [-39.811681, -73.247705], [-39.811699, -73.247635], [-39.811789, -73.247635], [-39.811878, -73.247641], [-39.812166, -73.247746], [-39.812166, -73.247898], [-39.812013, -73.247956], [-39.811842, -73.247992]] }] },
+      { up: 4.7, corners: [[-39.811762, -73.248068], [-39.811658, -73.247933], [-39.811636, -73.247816], [-39.811681, -73.247705], [-39.811681, -73.24758], [-39.811789, -73.24758], [-39.811878, -73.247641], [-39.812166, -73.247746], [-39.812166, -73.247898], [-39.812013, -73.247956], [-39.811842, -73.247992]] }] },
+  // The docks and gangways along the Costanera north of the bridge are in the model `paseo-costanera`.
+  modelPiers: new Set([127263778, 1161033758, 1161033760, 1161033762, 1161033763, 1161033764, 1161137983, 1161137984, 1161137985, 1161137989, 1161137990, 1161137991]),
   // The poplar avenue at the entrance of the Universidad Austral and the street it leads to. The map calls the whole campus's streets service roads.
   serviceStreets: new Set(["Avenida Rector Eduardo Morales Miranda", "Avenida Presidente Carlos Ibáñez del Campo"]),
   // Wetlands, meadows and gardens that nobody has mapped. December 3, 2026 had no clouds over any of it.

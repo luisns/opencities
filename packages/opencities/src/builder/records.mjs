@@ -49,6 +49,8 @@ export const isWooded = (center) => Boolean(cityAt(center)?.wooded);
 export const palmsIn = (center) => cityAt(center)?.palms ?? null;
 
 /** The streets whose shops stand back under the floors above them. */
+/** Piers that a 3D model draws, by OpenStreetMap way. The map paints a pier as ground, which leaves a sandy patch around a floating one. */
+export const modelPiersIn = (center) => cityAt(center)?.modelPiers ?? new Set();
 export const arcadesIn = (center) => cityAt(center)?.arcades ?? [];
 /** A city's own list of its litter bins, in place of the map's. */
 export const binsIn = (center) => cityAt(center)?.bins ?? null;

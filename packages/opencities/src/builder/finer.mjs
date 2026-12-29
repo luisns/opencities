@@ -35,16 +35,19 @@ export async function finerGround(hills, center, spots, read, { water = [], road
     if (road !== undefined && v < road + low && !isWet(i, j)) v = road + low;
     v = v === undefined ? undefined : Math.round((v - low) * 10) / 10; at.set(k, v); return v;
   };
-  const chosen = [];
+  const chosen = [], floors = new Set();
   for (let r = 0; r + 1 < across; r++) for (let c = 0; c + 1 < across; c++) {
     const x = (c + 0.5) * cell - half, y = half - (r + 0.5) * cell; if (!near.some((s) => Math.hypot(x - s.x, y - s.y) <= s.r)) continue;
     const k = r * across + c, [a, b, d, e] = [up[k], up[k + 1], up[k + across], up[k + across + 1]]; let miss = 0, all = true;
     for (let j = 0; j <= SMALL && all; j++) for (let i = 0; i <= SMALL && all; i++) { const v = height(c * SMALL + i, r * SMALL + j), s = i / SMALL, t = j / SMALL; if (v === undefined) all = false; else miss += (v - (s + t <= 1 ? a + (b - a) * s + (d - a) * t : e + (d - e) * (1 - s) + (b - e) * (1 - t))) ** 2; }
     if (all && Math.sqrt(miss / (SMALL + 1) ** 2) > ROUGH) chosen.push(k);
+    // A square that stays whole can still have a corner in a basin, where the usual heights would leave a low mound.
+    else for (const q of [k, k + 1, k + across, k + across + 1]) { const [x, y] = place((q % across) * SMALL, Math.floor(q / across) * SMALL); if (basins.some((b) => inside([center[1] + x / kx, center[0] + y / METERS], b.corners.map(([lat, lon]) => [lon, lat])))) floors.add(q); }
   }
   if (!chosen.length) return hills;
   // The corners belong to the ordinary squares beside them too.
   for (const k of chosen) for (const q of [k, k + 1, k + across, k + across + 1]) up[q] = height((q % across) * SMALL, Math.floor(q / across) * SMALL);
+  for (const q of floors) up[q] = height((q % across) * SMALL, Math.floor(q / across) * SMALL) ?? up[q];
   const change = (list) => { let last = 0; return list.map((v) => { const n = Math.round(v * 10), s = n - last; last = n; return s; }); };
   const inner = chosen.flatMap((k) => Array.from({ length: SMALL ** 2 }, (_, n) => height((k % across) * SMALL + (n % SMALL), Math.floor(k / across) * SMALL + Math.floor(n / SMALL))));
   return { ...hills, steps: change(up), fine: { across: SMALL, squares: chosen.map((k, n) => k - (n ? chosen[n - 1] : 0)), steps: change(inner) } };
