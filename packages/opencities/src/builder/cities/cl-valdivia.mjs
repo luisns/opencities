@@ -12,12 +12,19 @@ const DOUBLES = [[-39.815116, -73.248625], [-39.81517, -73.23957], [-39.820246, 
   [-39.837938, -73.279334], [-39.837382, -73.277924], [-39.837349, -73.278614], [-39.837018, -73.278941], [-39.836767, -73.278287], [-39.836896, -73.277815], [-39.836908, -73.277679], [-39.836766, -73.277565], [-39.836705, -73.277856]];
 /** The green and ochre block on Los Lingues, which the map lacks and the satellite saw as pieces up to 55 m tall. Its outline, as [longitude, latitude], and its height come from three street photos. */
 const GREEN_BLOCK = { ring: [[-73.260513, -39.816248], [-73.2607, -39.815999], [-73.260812, -39.816048], [-73.260624, -39.816298], [-73.260513, -39.816248]], m: 21 };
+/** Two gated neighborhoods of two-floor houses in Torobayo, which the satellite saw as up to 20 m tall, probably because of the trees between them. Street photos from Ruta T-350 show their roofs no higher than `m` meters. Outlines from OpenStreetMap, as [longitude, latitude]. */
+const LOW = [
+  { m: 8, ring: [[-73.269257, -39.836272], [-73.271349, -39.835458], [-73.270787, -39.834977], [-73.270478, -39.834604], [-73.270195, -39.834054], [-73.270034, -39.833414], [-73.268392, -39.833748], [-73.268371, -39.833815], [-73.269139, -39.836062], [-73.269257, -39.836272]] },
+  { m: 9, ring: [[-73.272559, -39.836018], [-73.271655, -39.835616], [-73.271364, -39.835401], [-73.270422, -39.83576], [-73.270741, -39.836192], [-73.270665, -39.83622], [-73.270693, -39.836262], [-73.270326, -39.836483], [-73.270177, -39.836747], [-73.269771, -39.836721], [-73.270696, -39.838427], [-73.272559, -39.836018]] },
+];
+/** The satellite's heights, but no higher than the photos show. */
+export const lowered = (at) => (lat, lon) => { const z = at(lat, lon), most = LOW.find((l) => inside([lon, lat], l.ring))?.m; return most === undefined || z === null || z === undefined ? z : Math.min(z, most); };
 /** Houses that the map lacks, and Google's satellite heights of 2023 for every building without a height or floors on the map. */
 async function roofs(buildings, box, { say }) {
   const pieces = unmapped(await overturePieces(box, say), buildings.map(lineOf).filter((l) => l.length > 3)).filter((h) => !DOUBLES.some(([lat, lon]) => inside([lon, lat], h.ring)));
   say("Reading building heights from Google's Open Buildings 2.5D Temporal...");
   // The files count meters from the south, so the zone says so too.
-  const at = await openTops({ manifest: "97_EPSG_32718_2023_06_30.json", zone: "18 +south" }, box);
+  const at = lowered(await openTops({ manifest: "97_EPSG_32718_2023_06_30.json", zone: "18 +south" }, box));
   return { added: addTops(buildings, at), houses: [...withTops(pieces, at), GREEN_BLOCK] };
 }
 
