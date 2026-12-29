@@ -237,7 +237,7 @@
   "https://commons.wikimedia.org/wiki/File:Puente_de_Las_%C3%81nimas_02.jpg",
   "https://www.mapillary.com/app/?pKey=1136795797794544"
  ],
- "notes": "The river's edge, the lamps' spots and the outlines of the docks are OpenStreetMap's. The height of the lamps, and the stones, are estimated from photos. The docks' height is a guess: the two pavilions on them really stand about 2 m higher, level with the walk.",
+ "notes": "The river's edge, the lamps' spots and the outlines of the docks are OpenStreetMap's. The height of the lamps, and the stones, are estimated from photos. The docks' height is a guess.",
  "docks": [
   {
    "way": 1161137985,
@@ -267,7 +267,7 @@
      -73.2396375
     ]
    ],
-   "up": 0.75
+   "up": 2.15
   },
   {
    "way": 1161137989,
@@ -297,7 +297,7 @@
      -73.2424807
     ]
    ],
-   "up": 0.75
+   "up": 2.15
   },
   {
    "way": 1161137984,

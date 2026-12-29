@@ -5,9 +5,9 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { groundFrom } from "../../../packages/opencities/src/builder/bridges.mjs";
 import { project } from "../../../packages/opencities/src/builder/geo.mjs";
 import { addLandmark } from "../../../packages/opencities/src/builder/landmark.mjs";
-import { edgeGlb } from "./river-edge.mjs";
+import { edgeGlb, floorsOf } from "./river-edge.mjs";
 
-const [out, folder] = process.argv.slice(2);
+const [out, folder] = process.argv.slice(2), floors = [];
 if (!out) throw new Error("Usage: node site/scripts/art/valdivia-promenade.mjs OUT_FOLDER [places/cl/valdivia]");
 mkdirSync(out, { recursive: true });
 for (const [part, id] of [["wall", "paseo-costanera"], ["bank", "paseo-costanera-east"]]) {
@@ -22,4 +22,11 @@ for (const [part, id] of [["wall", "paseo-costanera"], ["bank", "paseo-costanera
     id, building: d.id, name: d.name, at: d.origin, open: true, terrainFit: true, plain: file("far"), by: "luisns", license: "MIT",
     source: "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/valdivia-promenade.mjs", notes: `${d.notes} Sources: ${d.sources.join(" ")}`,
   }, console.log);
+  floors.push(...floorsOf(d));
+}
+// The paving lies a little over the ground, and the docks over the river, so the map has to know where people can stand. The middle of a strip reaches 0.8 m less far than its edge.
+if (folder) {
+  const file = `${folder}/scene.json`, scene = JSON.parse(readFileSync(file, "utf8")), p = project(JSON.parse(readFileSync(`${folder}/place.json`, "utf8")).center);
+  scene.floors = floors.map(({ wide, line }) => [Math.max(2, Math.round((wide - 1.6) * 10) / 10), ...line.flatMap(([lat, lon, up]) => [...p.to({ lat, lon }), Math.round(up * 20) / 10])]);
+  writeFileSync(file, JSON.stringify(scene));
 }
