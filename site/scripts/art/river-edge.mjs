@@ -78,9 +78,9 @@ export function edgeOf(d, detail = "full") {
     const bank = lineOf(d.bank.line), roll = dice(7);
     for (let t = 1; t < bank.long; t += 1.5) {
       // Stones lie in groups, with bare grass between them.
-      const [r, off, turn, tone, keep] = [0.4 + roll() * 0.55, -0.3 + roll() * 2.2, roll() * 6.28, Math.floor(roll() * 3), roll()], group = 0.5 + 0.5 * Math.sin(t / 9) * Math.cos(t / 23 + 1);
+      const [r, off, turn, tone, keep] = [0.4 + roll() * 0.55, -1.5 + roll() * 2.5, roll() * 6.28, Math.floor(roll() * 3), roll()], group = 0.5 + 0.5 * Math.sin(t / 9) * Math.cos(t / 23 + 1);
       if (group < 1 - d.bank.stones - 0.05 || keep > want.stones) continue;
-      const [x, y] = bank.spot(t, off), up = off * 0.27, ring = (k, h) => Array.from({ length: 6 }, (_, i) => { const a = turn + (i / 6) * 2 * Math.PI, wob = 0.8 + 0.2 * Math.sin(i * 2.4 + turn); return [x + r * k * wob * Math.cos(a), up + h * r, -y - r * k * wob * Math.sin(a)]; });
+      const [x, y] = bank.spot(t, off), up = 0.35 + (off + 1.5) * 0.3, ring = (k, h) => Array.from({ length: 6 }, (_, i) => { const a = turn + (i / 6) * 2 * Math.PI, wob = 0.8 + 0.2 * Math.sin(i * 2.4 + turn); return [x + r * k * wob * Math.cos(a), up + h * r, -y - r * k * wob * Math.sin(a)]; });
       s.skin(stones[tone], [ring(0.95, -0.7), ring(1, 0.1), ring(0.55, 0.6)], { base: true });
     }
   }
