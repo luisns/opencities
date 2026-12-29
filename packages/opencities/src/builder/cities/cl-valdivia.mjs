@@ -6,8 +6,8 @@ import { unmapped } from "../rio.mjs";
 
 const lineOf = (b) => (b.geometry ?? b.members?.filter((m) => m.role === "outer").flatMap((m) => m.geometry ?? []) ?? []).filter(Boolean).map((q) => [q.lon, q.lat]);
 
-/** Footprints from a satellite that are a building of the map a few meters off: the craft market on the Costanera. */
-const DOUBLES = [[-39.815116, -73.248625]];
+/** Footprints from a satellite that are a building of the map a few meters off: the craft market on the Costanera, and the front of two shops on Avenida Picarte. */
+const DOUBLES = [[-39.815116, -73.248625], [-39.81517, -73.23957]];
 /** Houses that the map lacks, and Google's satellite heights of 2023 for every building without a height or floors on the map. */
 async function roofs(buildings, box, { say }) {
   const pieces = unmapped(await overturePieces(box, say), buildings.map(lineOf).filter((l) => l.length > 3)).filter((h) => !DOUBLES.some(([lat, lon]) => inside([lon, lat], h.ring)));
