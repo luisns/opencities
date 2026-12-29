@@ -42,7 +42,7 @@ const file = join(folder, "trees.bin"), bytes = readFileSync(file), rows = new I
 const p = project(json("place.json").center), { roads } = json("scene.json"), { names, roads: { name } } = json("road-facts.json");
 
 /** The campus streets that the map draws, in half meters, and how far from their middle a trunk stands: 3 m of road and a curb. */
-const STREETS = ["Avenida Rector Eduardo Morales Miranda", "Avenida Presidente Carlos Ibáñez del Campo"], CURB = 7.2;
+const STREETS = ["Avenida Rector Eduardo Morales Miranda", "Avenida Presidente Carlos Ibáñez del Campo", "Avenida Elena Haverbeck Richter", "Avenida Fernando Santiván", "Avenida Inés Bischoff von Stillfried de Haverbeck", "Avenida Profesor Gastone Mascetti", "Avenida Senador Carlos Acharán Arce", "Avenida Zoltan Nagy Yantstsky", "Doctor Eduardo Tallman", "Julio Sarrazín", "Pasaje Elisa Prochelle"], CURB = 7.2;
 const lines = roads.filter((_, i) => STREETS.includes(names[name[i]]));
 if (!lines.length) throw new Error("The avenue isn't on the map. Run `npm run roads -- places/cl/valdivia` first.");
 /** The closest spot on those streets, and how far away it is. */

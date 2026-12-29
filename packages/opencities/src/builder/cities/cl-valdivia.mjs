@@ -6,8 +6,8 @@ import { unmapped } from "../rio.mjs";
 
 const lineOf = (b) => (b.geometry ?? b.members?.filter((m) => m.role === "outer").flatMap((m) => m.geometry ?? []) ?? []).filter(Boolean).map((q) => [q.lon, q.lat]);
 
-/** Footprints from a satellite that are a building of the map a few meters off: the craft market on the Costanera, and the front of two shops and a fire station on Avenida Picarte. */
-const DOUBLES = [[-39.815116, -73.248625], [-39.81517, -73.23957], [-39.820246, -73.230162]];
+/** Footprints from a satellite that are a building of the map a few meters off: the craft market on the Costanera, the front of two shops and a fire station on Avenida Picarte, and two on the middle of campus streets of the Universidad Austral. */
+const DOUBLES = [[-39.815116, -73.248625], [-39.81517, -73.23957], [-39.820246, -73.230162], [-39.807162, -73.249634], [-39.810069, -73.250575]];
 /** Houses that the map lacks, and Google's satellite heights of 2023 for every building without a height or floors on the map. */
 async function roofs(buildings, box, { say }) {
   const pieces = unmapped(await overturePieces(box, say), buildings.map(lineOf).filter((l) => l.length > 3)).filter((h) => !DOUBLES.some(([lat, lon]) => inside([lon, lat], h.ring)));
@@ -95,7 +95,7 @@ export default {
   // The docks and gangways along the Costanera north of the bridge are in the model `paseo-costanera`.
   modelPiers: new Set([127263778, 1161033758, 1161033760, 1161033762, 1161033763, 1161033764, 1161137983, 1161137984, 1161137985, 1161137989, 1161137990, 1161137991]),
   // The poplar avenue at the entrance of the Universidad Austral and the street it leads to. The map calls the whole campus's streets service roads.
-  serviceStreets: new Set(["Avenida Rector Eduardo Morales Miranda", "Avenida Presidente Carlos Ibáñez del Campo"]),
+  serviceStreets: new Set(["Avenida Rector Eduardo Morales Miranda", "Avenida Presidente Carlos Ibáñez del Campo", "Avenida Elena Haverbeck Richter", "Avenida Fernando Santiván", "Avenida Inés Bischoff von Stillfried de Haverbeck", "Avenida Profesor Gastone Mascetti", "Avenida Senador Carlos Acharán Arce", "Avenida Zoltan Nagy Yantstsky", "Doctor Eduardo Tallman", "Julio Sarrazín", "Pasaje Elisa Prochelle"]),
   // Wetlands, meadows and gardens that nobody has mapped. December 3, 2026 had no clouds over any of it.
   greenery: { lawns: [BANK_LAWN], day: "S2B_MSIL2A_20261203T143649_R096_T18GXA_20261203T180636", cover: "ESA_WorldCover_10m_2021_v200_S42W075",
     source: { name: "Contains modified Copernicus Sentinel data 2026; ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium", license: "CC BY 4.0", url: "https://esa-worldcover.org/en/data-access", used: "Where the ground is green, how close trees stand, and where there is farmland" } },
