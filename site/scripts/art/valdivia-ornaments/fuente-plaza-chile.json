@@ -1,0 +1,29 @@
+{
+ "id": "fuente-plaza-chile",
+ "name": "Fuente de la Plaza Chile",
+ "osm": "n1382509065",
+ "origin": [-39.8125525, -73.2467591],
+ "faces": 190,
+ "lift": 0.22,
+ "sources": [
+  "https://www.openstreetmap.org/node/1382509065",
+  "https://commons.wikimedia.org/wiki/File:Fuente00_PlazaChile_02.jpg",
+  "https://commons.wikimedia.org/wiki/File:Fuente02_PlazaChileValdivia.jpg",
+  "https://commons.wikimedia.org/wiki/File:Fuente_plaza_chile_ii.jpg",
+  "https://commons.wikimedia.org/wiki/File:Fuente_plaza_chile_iii.jpg"
+ ],
+ "notes": "Its spot is OpenStreetMap's. Its sizes and the way it is turned are estimated from openly licensed photos.",
+ "parts": [
+  {"kind": "block", "size": [6.2, 6.2], "low": -0.8, "high": 0.05, "color": "stone #6f6a63"},
+  {"kind": "block", "size": [6.4, 0.12], "at": [0, -3.15], "low": -0.8, "high": 0.1, "color": "concrete #a19d94"},
+  {"kind": "block", "size": [6.4, 0.12], "at": [0, 3.15], "low": -0.8, "high": 0.1, "color": "concrete #a19d94"},
+  {"kind": "block", "size": [0.12, 6.2], "at": [-3.15, 0], "low": -0.8, "high": 0.1, "color": "concrete #a19d94"},
+  {"kind": "block", "size": [0.12, 6.2], "at": [3.15, 0], "low": -0.8, "high": 0.1, "color": "concrete #a19d94"},
+  {"kind": "basin", "outline": {"half": 1.45, "lobe": 1.05, "out": 0.5}, "wide": 0.24, "steps": [[0.06, 0.04], [0.06, 0.14], [0, 0.17], [0, 0.5], [0.05, 0.54], [0.09, 0.58], [0.09, 0.66]], "water": 0.5, "waterColor": "glass #2f8a90", "color": "stone #ecebe6"},
+  {"kind": "block", "size": [0.62, 0.62], "low": 0.05, "high": 0.72, "color": "stone #ecebe6"},
+  {"kind": "block", "size": [0.5, 0.5], "top": [0.3, 0.3], "low": 0.72, "high": 0.86, "color": "stone #ecebe6"},
+  {"kind": "turned", "profile": [[0.17, 0.86], [0.2, 0.92], [0.22, 1.02], [0.2, 1.18], [0.14, 1.42], [0.125, 1.55], [0.17, 1.6], [0.17, 1.66], [0.13, 1.7]], "color": "stone #ecebe6"},
+  {"kind": "turned", "ribs": 0.05, "profile": [[0.13, 1.68], [0.3, 1.72], [0.52, 1.8], [0.7, 1.92], [0.76, 2.0]], "color": "stone #ecebe6"},
+  {"kind": "turned", "profile": [[0.7, 1.99], [0.84, 2.0], [0.86, 2.04], [0.84, 2.09], [0.76, 2.1], [0.72, 2.05], [0.4, 1.98], [0.02, 1.96]], "color": "stone #ecebe6"}
+ ]
+}

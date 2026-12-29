@@ -5,7 +5,7 @@ import { glb, shape } from "./tools.mjs";
 
 const KY = 111320, black = "metal #26292b", planks = "paint #8c857a", hull = "paint #4a4c4d", light = "concrete #c9c4b8", lit = "lamp #ffe9c4", stones = ["stone #7d7a73", "stone #68655f", "stone #8d887e"];
 /** An outline cut into triangles, as in game.mjs. Kept here too, so this file and tools.mjs work anywhere. */
-function triangles(ring) {
+export function triangles(ring) {
   const left = ring.map((_, i) => i), out = [], cross = (a, b, c) => (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]);
   while (left.length > 3) {
     const n = left.length; let cut = -1;

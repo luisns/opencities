@@ -1,0 +1,23 @@
+{
+ "id": "busto-lord-cochrane",
+ "name": "Busto de Lord Cochrane",
+ "osm": "n10186074718",
+ "origin": [-39.8123247, -73.2471498],
+ "faces": 280,
+ "lift": 0.06,
+ "sources": [
+  "https://www.openstreetmap.org/node/10186074718",
+  "https://commons.wikimedia.org/wiki/File:BustoLordCochrane00_Valdiva.jpg",
+  "https://commons.wikimedia.org/wiki/File:BustoLordCochrane01_Valdiva.jpg"
+ ],
+ "notes": "Sizes are estimated from photos, and it is assumed to look toward Calle Yungay. It is a plain figure on purpose, without the inscriptions or a likeness, because the original is from 1969.",
+ "parts": [
+  {"kind": "block", "size": [2.1, 2.1], "low": -0.8, "high": 0.12, "color": "concrete #8f9196"},
+  {"kind": "block", "size": [1.15, 1.15], "low": 0.12, "high": 0.3, "color": "stone #4a4e55"},
+  {"kind": "block", "size": [1, 1], "low": 0.3, "high": 0.42, "color": "stone #4a4e55"},
+  {"kind": "block", "size": [0.86, 0.86], "top": [0.6, 0.6], "low": 0.42, "high": 2, "color": "stone #4a4e55"},
+  {"kind": "block", "size": [0.5, 0.5], "low": 2, "high": 2.08, "color": "wood #5e4a3a", "big": 0.2},
+  {"kind": "block", "size": [0.13, 0.13], "low": 2.08, "high": 2.4, "color": "metal #5b4a3b", "big": 0.6},
+  {"kind": "bust", "low": 2.25, "high": 0.95, "color": "metal #7a5f45"}
+ ]
+}

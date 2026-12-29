@@ -1,0 +1,24 @@
+{
+ "id": "busto-bernardo-ohiggins",
+ "name": "Busto de Bernardo O'Higgins",
+ "osm": "n7253745308",
+ "origin": [-39.8124105, -73.2466283],
+ "faces": 190,
+ "lift": 0.06,
+ "sources": [
+  "https://www.openstreetmap.org/node/7253745308",
+  "https://commons.wikimedia.org/wiki/File:OhigginsBustoValdivia00.jpg",
+  "https://commons.wikimedia.org/wiki/File:OhigginsBustoValdivia01.jpg"
+ ],
+ "notes": "Sizes are estimated from photos, and the way it looks is a guess. It is a plain figure on purpose, without the inscriptions or a likeness.",
+ "parts": [
+  {"kind": "block", "size": [1.9, 1.9], "low": -0.8, "high": 0.2, "color": "stone #6d7178"},
+  {"kind": "block", "size": [1.25, 1.1], "at": [0, -1.5], "low": -0.8, "high": 0.06, "color": "concrete #b9b4a8"},
+  {"kind": "block", "size": [0.5, 0.45], "low": 0.2, "high": 1.75, "color": "stone #4a4e55"},
+  {"kind": "block", "size": [0.56, 0.5], "low": 1.75, "high": 1.8, "color": "stone #4a4e55"},
+  {"kind": "block", "size": [0.34, 0.02], "at": [0, -0.232], "low": 1.2, "high": 1.62, "color": "metal #b98a4e", "big": 0.1},
+  {"kind": "block", "size": [0.44, 0.38], "low": 1.8, "high": 1.98, "color": "metal #8c6b4a", "big": 0.2},
+  {"kind": "block", "size": [0.34, 0.28], "low": 1.98, "high": 2.06, "color": "metal #8c6b4a", "big": 0.2},
+  {"kind": "bust", "low": 2.04, "high": 0.95, "color": "metal #8c6b4a"}
+ ]
+}

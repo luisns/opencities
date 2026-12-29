@@ -234,6 +234,12 @@
       "license": "MIT",
       "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/valdivia-promenade.mjs",
       "used": "Shape of Paseo Costanera, riverside square"
+    },
+    {
+      "name": "luisns",
+      "license": "MIT",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/valdivia-ornaments.mjs",
+      "used": "The fountain and the two busts of Plaza Chile"
     }
   ]
 }
