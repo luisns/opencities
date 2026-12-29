@@ -109,7 +109,7 @@
     "guessed": 448,
     "sections": 599,
     "bridges": 22,
-    "trees": 84107,
+    "trees": 84102,
     "mappedTrees": 24175,
     "joined": 49041,
     "blocks": 25595,
@@ -240,6 +240,12 @@
       "license": "MIT",
       "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/valdivia-ornaments.mjs",
       "used": "The fountain and the two busts of Plaza Chile"
+    },
+    {
+      "name": "luisns",
+      "license": "MIT",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/valdivia-walkway.mjs",
+      "used": "The covered walkway along the poplar avenue of the Universidad Austral"
     }
   ]
 }

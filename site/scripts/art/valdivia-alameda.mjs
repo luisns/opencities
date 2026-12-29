@@ -81,6 +81,8 @@ let changed = 0, others = 0;
 for (let i = 0; i < rows.length; i += 3) {
   const [x, y, kind] = rows.subarray(i, i + 3);
   if (shapeIn(kind) === USUAL && closest(x, y, avenue).away < OPEN && !mapped.some(([a, b]) => Math.hypot(a - x, b - y) < 8)) continue;
+  // Four other trees stood within 3 m of a poplar, in its row. Photos show only poplars there.
+  if (!poplars.has(i) && [...poplars].some((j) => Math.hypot(rows[j] - x, rows[j + 1] - y) < 6.5)) continue;
   kept.push(x, y, kind);
   if (x !== before[i] || y !== before[i + 1] || kind !== before[i + 2]) poplars.has(i) ? changed++ : others++;
 }
