@@ -67,21 +67,7 @@
    "every": 21,
    "long": 9,
    "back": 8.4
-  },
-  "rise": [
-   [
-    0,
-    0.97
-   ],
-   [
-    26,
-    0.97
-   ],
-   [
-    42,
-    0
-   ]
-  ]
+  }
  },
  "lamps": {
   "tall": 5.5,
@@ -127,7 +113,7 @@
   "https://commons.wikimedia.org/wiki/File:Galeria_en_costanera.jpg",
   "https://www.mapillary.com/app/?pKey=546298527775541"
  ],
- "notes": "The river's edge, two of the lamps and the outlines of the docks are OpenStreetMap's. The wall's height, about 2.3 m over the water and 1 m more by the bridge, the height of the lamps and docks, and the spots of the other lamps, the railing and the benches are estimated from photos.",
+ "notes": "The river's edge, two of the lamps and the outlines of the docks are OpenStreetMap's. The wall's height, about 2.3 m over the water, the height of the lamps and docks, and the spots of the other lamps, the railing and the benches are estimated from photos.",
  "docks": [
   {
    "way": 1161033758,

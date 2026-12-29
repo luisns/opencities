@@ -71,6 +71,9 @@ async function promenade([lat, lon], half) {
 }
 
 // Valdivia, a low city between rivers and wetlands. No open laser scan covers it.
+/** The green bank between the river and the promenade, which nobody has mapped. Seen in photos. */
+const BANK_LAWN = [[-39.809503, -73.246004], [-39.809342, -73.245817], [-39.809135, -73.245547], [-39.809031, -73.245359], [-39.808905, -73.245095], [-39.808842, -73.244784], [-39.808819, -73.244491], [-39.808819, -73.244093], [-39.808842, -73.243776], [-39.808873, -73.24367], [-39.809022, -73.243313], [-39.810217, -73.240657], [-39.811915, -73.237885], [-39.812145, -73.237557], [-39.812406, -73.237352], [-39.81242, -73.237382], [-39.812162, -73.237584], [-39.811935, -73.237908], [-39.810239, -73.240677], [-39.809045, -73.24333], [-39.808898, -73.243684], [-39.808868, -73.243784], [-39.808846, -73.244094], [-39.808846, -73.244489], [-39.808868, -73.244778], [-39.80893, -73.245081], [-39.809053, -73.24534], [-39.809155, -73.245524], [-39.80936, -73.245791], [-39.809521, -73.245978]];
+
 export default {
   box: [-39.95, -73.4, -39.7, -73.1], roofs, hilly: true, ground, groundSource: GEDTM,
   finer: { spots: [[-39.817532, -73.249603, 45], [-39.81705, -73.249331, 45], [-39.816526, -73.249189, 45], [-39.816089, -73.249087, 45], [-39.815603, -73.249025, 45], [-39.815163, -73.249076, 45], [-39.814629, -73.248975, 45], [-39.814101, -73.24884, 45], [-39.813572, -73.248704, 45], [-39.813048, -73.248538, 45], [-39.812529, -73.248347, 45], [-39.812011, -73.248157, 45], [-39.811559, -73.247815, 45],
@@ -85,6 +88,8 @@ export default {
       { up: RIVER, corners: [[-39.811123, -73.247491], [-39.811038, -73.247666], [-39.810355, -73.24711], [-39.809771, -73.246362], [-39.809556, -73.246268], [-39.809511, -73.246485], [-39.809416, -73.246397], [-39.809506, -73.245999], [-39.809345, -73.245812], [-39.809138, -73.245543], [-39.809035, -73.245356], [-39.808909, -73.245093], [-39.808846, -73.244783], [-39.808824, -73.244491], [-39.808824, -73.244093], [-39.808846, -73.243777], [-39.808878, -73.243672], [-39.809026, -73.243315], [-39.81022, -73.240661], [-39.811918, -73.237889], [-39.812147, -73.237562], [-39.812408, -73.237357], [-39.811505, -73.235959], [-39.80881, -73.240053], [-39.807373, -73.243561], [-39.808091, -73.246602], [-39.810337, -73.248122], [-39.810607, -73.248531]] },
       // Behind the face of the wall, under the walk of the model `paseo-costanera`, so no ground shows in front of it.
       { up: RIVER, corners: [[-39.811761, -73.248069], [-39.811581, -73.247835], [-39.811402, -73.247683], [-39.811182, -73.24752], [-39.811123, -73.24749], [-39.811038, -73.247666], [-39.810355, -73.24711], [-39.809771, -73.246362], [-39.809556, -73.246268], [-39.809564, -73.246235], [-39.809786, -73.246331], [-39.810372, -73.247083], [-39.811029, -73.247618], [-39.811112, -73.247447], [-39.811193, -73.247488], [-39.811416, -73.247654], [-39.811598, -73.247808], [-39.81178, -73.248045]] },
+      // The ground joins the walk at its own height, and rises to the street behind it.
+      { up: QUAY, corners: [[-39.812086, -73.248159], [-39.811853, -73.248073], [-39.811773, -73.248043], [-39.811596, -73.247813], [-39.811414, -73.247659], [-39.811193, -73.247494], [-39.811224, -73.247423], [-39.811446, -73.247589], [-39.811635, -73.247749], [-39.811806, -73.24797], [-39.81187, -73.247994], [-39.812103, -73.24808]] },
       // The Costanera runs level under the first span of the bridge Pedro de Valdivia. Its height is estimated from photos.
       { up: 4.7, corners: [[-39.811762, -73.248068], [-39.811658, -73.247933], [-39.811636, -73.247816], [-39.811681, -73.247705], [-39.811681, -73.24758], [-39.811789, -73.24758], [-39.811878, -73.247641], [-39.812166, -73.247746], [-39.812166, -73.247898], [-39.812013, -73.247956], [-39.811842, -73.247992]] }] },
   // The docks and gangways along the Costanera north of the bridge are in the model `paseo-costanera`.
@@ -92,7 +97,7 @@ export default {
   // The poplar avenue at the entrance of the Universidad Austral and the street it leads to. The map calls the whole campus's streets service roads.
   serviceStreets: new Set(["Avenida Rector Eduardo Morales Miranda", "Avenida Presidente Carlos Ibáñez del Campo"]),
   // Wetlands, meadows and gardens that nobody has mapped. December 3, 2026 had no clouds over any of it.
-  greenery: { day: "S2B_MSIL2A_20261203T143649_R096_T18GXA_20261203T180636", cover: "ESA_WorldCover_10m_2021_v200_S42W075",
+  greenery: { lawns: [BANK_LAWN], day: "S2B_MSIL2A_20261203T143649_R096_T18GXA_20261203T180636", cover: "ESA_WorldCover_10m_2021_v200_S42W075",
     source: { name: "Contains modified Copernicus Sentinel data 2026; ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium", license: "CC BY 4.0", url: "https://esa-worldcover.org/en/data-access", used: "Where the ground is green, how close trees stand, and where there is farmland" } },
   source: { name: "Overture Maps Foundation, from Microsoft Global ML Building Footprints and Google Open Buildings, with heights from Google Open Buildings 2.5D Temporal (2023)", license: "ODbL-1.0 (Microsoft); CC BY 4.0, also offered under ODbL-1.0 (Google)", url: "https://docs.overturemaps.org/attribution/", used: "Houses that OpenStreetMap doesn't have, and heights that nobody recorded" },
 };
