@@ -41,3 +41,4 @@ and put the first three models back with `npm run landmark` if their shapes chan
   - **Shops change their fronts.** A photo from 2012 shows columns and a gable on Galería Centro Nuevo. In 2024 they were gone.
 - **On Arauco, the street photos lie several meters from their real spots,** up to 7 m too far south at the east end. A wall is at the right distance when the ground below it lies about 1.8 m under the camera.
 - **Along the Costanera by Calle-Calle bridge, the street photos sit 8 to 9 m too far south of the map's outlines.** Three photographers on three dates agree. Move them first, or a photo shows the house next door.
+- **The first part of Avenida Picarte comes from 360-degree photos of October 2024,** which sit 4 m too far west and 6 m too far south of the outlines. Two fronts, at the cream sheet-metal shops and the two shops beside them, stand 5 to 9 m nearer to the street in the photos than on the map. We kept the outlines and fitted the widths.
