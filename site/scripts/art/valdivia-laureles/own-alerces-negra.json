@@ -1,0 +1,88 @@
+{
+ "id": "own-alerces-negra",
+ "name": "Black shop with a steep gable, Germán Saelzer",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=727205375411652",
+  "https://www.mapillary.com/app/?pKey=164291110066158"
+ ],
+ "notes": "Read by eye from 360-degree street photos of October 2023 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. Signs are left out. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.809834, -73.2537225],
+    [-39.809897, -73.2537675],
+    [-39.8099359, -73.2536752],
+    [-39.8098729, -73.2536301]
+   ],
+   "low": 0,
+   "high": 3.4,
+   "color": "#26282a",
+   "finish": "boards",
+   "look": {
+    "roofColor": "#4b4d4f"
+   }
+  },
+  {
+   "outline": [
+    [-39.8098339, -73.2537228],
+    [-39.8098969, -73.2537678],
+    [-39.8099361, -73.2536749],
+    [-39.8098731, -73.2536298]
+   ],
+   "low": 3.1799999999999997,
+   "high": 6.3,
+   "color": "#26282a",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 3.0,
+    "ridge": "long",
+    "roofColor": "#4b4d4f"
+   }
+  },
+  {
+   "outline": [
+    [-39.8098264, -73.2537331],
+    [-39.8098942, -73.2537815],
+    [-39.8098998, -73.2537682],
+    [-39.8098321, -73.2537198]
+   ],
+   "low": 2.8,
+   "high": 3,
+   "color": "#3b3d3e"
+  },
+  {
+   "a": [-39.809834, -73.2537225],
+   "b": [-39.809897, -73.2537675],
+   "items": [
+    {
+     "kind": "panel",
+     "x1": 0.4,
+     "x2": 2.8,
+     "low": 0.3,
+     "high": 2.6,
+     "color": "#b9bcbb",
+     "out": 0.06
+    },
+    {
+     "kind": "panel",
+     "x1": 3.0,
+     "x2": 5.4,
+     "low": 0.3,
+     "high": 2.6,
+     "color": "#b9bcbb",
+     "out": 0.06
+    },
+    {
+     "kind": "panel",
+     "x1": 5.6,
+     "x2": 8.0,
+     "low": 0.3,
+     "high": 2.6,
+     "color": "#b9bcbb",
+     "out": 0.06
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}
