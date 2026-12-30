@@ -1,0 +1,100 @@
+{
+ "id": "own-pelues-negra",
+ "name": "Black house with a steep gable, Los Pelúes",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=1850574392215134",
+  "https://www.mapillary.com/app/?pKey=1475289293725185"
+ ],
+ "notes": "Read by eye from 360-degree street photos of April 2025 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. A tree hides the middle.",
+ "parts": [
+  {
+   "outline": [
+    [-39.8148125, -73.2594077],
+    [-39.814768, -73.2595381],
+    [-39.8148994, -73.2596142],
+    [-39.814944, -73.2594839]
+   ],
+   "low": 0,
+   "high": 2.9,
+   "color": "#3d4043",
+   "finish": "boards",
+   "look": {
+    "roofColor": "#4d5052"
+   }
+  },
+  {
+   "outline": [
+    [-39.8147911, -73.2594696],
+    [-39.8147663, -73.2595422],
+    [-39.8148982, -73.2596187],
+    [-39.814923, -73.2595461]
+   ],
+   "low": 2.73,
+   "high": 7.4,
+   "color": "#3d4043",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 4.55,
+    "ridge": "long",
+    "roofColor": "#4d5052"
+   }
+  },
+  {
+   "outline": [
+    [-39.814816, -73.2594033],
+    [-39.8147867, -73.2594889],
+    [-39.8149149, -73.2595632],
+    [-39.8149442, -73.2594776]
+   ],
+   "low": 2.85,
+   "high": 5.2,
+   "color": "#3d4043",
+   "look": {
+    "roof": "slope",
+    "roofHeight": 2.23,
+    "slopeToward": 114,
+    "roofColor": "#4d5052"
+   }
+  },
+  {
+   "a": [-39.8148125, -73.2594077],
+   "b": [-39.814768, -73.2595381],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 7.0,
+     "x2": 10.6,
+     "low": 0.9,
+     "high": 2.2,
+     "glass": "#5d6a70",
+     "frame": "#2a2c2e",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [3, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 8.5,
+     "x2": 10.0,
+     "low": 4.5,
+     "high": 5.4,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "panel",
+     "x1": 1.2,
+     "x2": 3.0,
+     "low": 0.1,
+     "high": 2.3,
+     "color": "#2e3032",
+     "out": 0.05
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

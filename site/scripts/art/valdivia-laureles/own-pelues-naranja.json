@@ -1,0 +1,89 @@
+{
+ "id": "own-pelues-naranja",
+ "name": "Orange house, Los Pelúes",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=1685346789038682",
+  "https://www.mapillary.com/app/?pKey=9894707777283126"
+ ],
+ "notes": "Read by eye from 360-degree street photos of April 2025 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.8156147, -73.2564777],
+    [-39.8156302, -73.256433],
+    [-39.8155646, -73.2563945],
+    [-39.8155491, -73.2564393]
+   ],
+   "low": 0,
+   "high": 2.6,
+   "color": "#b5512f",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.815617, -73.2564797],
+    [-39.8156328, -73.2564339],
+    [-39.8155648, -73.256394],
+    [-39.8155489, -73.2564398]
+   ],
+   "low": 2.6,
+   "high": 5.4,
+   "color": "#b5512f",
+   "look": {
+    "roof": "slope",
+    "roofHeight": 2.68,
+    "slopeToward": 294,
+    "roofColor": "#8d8a84"
+   }
+  },
+  {
+   "a": [-39.8156147, -73.2564777],
+   "b": [-39.8156302, -73.256433],
+   "items": [
+    {
+     "kind": "panel",
+     "x1": 0.0,
+     "x2": 4.2,
+     "low": 2.5,
+     "high": 2.65,
+     "color": "#8d3f26",
+     "out": 0.32
+    },
+    {
+     "kind": "window",
+     "x1": 1.1,
+     "x2": 2.9,
+     "low": 3.6,
+     "high": 4.5,
+     "glass": "#5d6a70",
+     "frame": "#3a3a3c",
+     "edge": 0.1,
+     "out": 0.3,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "panel",
+     "x1": 0.6,
+     "x2": 1.5,
+     "low": 0.1,
+     "high": 2.3,
+     "color": "#4a2e22",
+     "out": 0.08
+    },
+    {
+     "kind": "window",
+     "x1": 1.95,
+     "x2": 3.6,
+     "low": 1.0,
+     "high": 2.0,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

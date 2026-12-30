@@ -1,0 +1,223 @@
+{
+ "id": "own-pelues-gemelas",
+ "name": "Twin brown houses, Los Pelúes",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=1369412564326666",
+  "https://www.mapillary.com/app/?pKey=722084657144882"
+ ],
+ "notes": "Read by eye from 360-degree street photos of April 2025 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. Trees and a hedge hide the lower part.",
+ "parts": [
+  {
+   "outline": [
+    [-39.8148596, -73.2585365],
+    [-39.8148801, -73.2584766],
+    [-39.8147568, -73.2584053],
+    [-39.8147363, -73.2584653]
+   ],
+   "low": 0,
+   "high": 4.9,
+   "color": "#6d4d40",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8148582, -73.2585415],
+    [-39.814882, -73.2584719],
+    [-39.8147582, -73.2584004],
+    [-39.8147344, -73.2584699]
+   ],
+   "low": 4.68,
+   "high": 7.5,
+   "color": "#6d4d40",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 2.7,
+    "ridge": "long",
+    "roofColor": "#5d5a58"
+   }
+  },
+  {
+   "outline": [
+    [-39.8148982, -73.2584233],
+    [-39.8149187, -73.2583634],
+    [-39.8147954, -73.2582921],
+    [-39.814775, -73.258352]
+   ],
+   "low": 0,
+   "high": 4.9,
+   "color": "#6d4d40",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8148969, -73.2584283],
+    [-39.8149206, -73.2583587],
+    [-39.8147968, -73.2582872],
+    [-39.8147731, -73.2583567]
+   ],
+   "low": 4.68,
+   "high": 7.5,
+   "color": "#6d4d40",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 2.7,
+    "ridge": "long",
+    "roofColor": "#5d5a58"
+   }
+  },
+  {
+   "outline": [
+    [-39.8148061, -73.2584339],
+    [-39.8148243, -73.2583805],
+    [-39.8147832, -73.2583568],
+    [-39.814765, -73.2584101]
+   ],
+   "low": 0,
+   "high": 5,
+   "color": "#6d4d40",
+   "finish": "boards",
+   "look": {
+    "roofColor": "#5d5a58"
+   }
+  },
+  {
+   "a": [-39.8148596, -73.2585365],
+   "b": [-39.8149187, -73.2583634],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 1.9,
+     "x2": 2.6,
+     "low": 4.3,
+     "high": 5.5,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [1, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 3.6,
+     "x2": 4.8,
+     "low": 3.4,
+     "high": 4.5,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [1, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 2.2,
+     "x2": 3.4,
+     "low": 5.9,
+     "high": 6.7,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [1, 1]
+    },
+    {
+     "kind": "panel",
+     "x1": 1.4,
+     "x2": 3.8,
+     "low": 0.1,
+     "high": 2.3,
+     "color": "#8a6a5a",
+     "out": 0.06
+    },
+    {
+     "kind": "piece",
+     "outline": [
+      [1.1, -0.9],
+      [4.1, -0.9],
+      [4.1, 0.0],
+      [1.1, 0.0]
+     ],
+     "low": 2.4,
+     "high": 2.65,
+     "color": "#5d5a58"
+    },
+    {
+     "kind": "window",
+     "x1": 12.48,
+     "x2": 13.18,
+     "low": 4.3,
+     "high": 5.5,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [1, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 14.18,
+     "x2": 15.38,
+     "low": 3.4,
+     "high": 4.5,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [1, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 12.78,
+     "x2": 13.98,
+     "low": 5.9,
+     "high": 6.7,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [1, 1]
+    },
+    {
+     "kind": "panel",
+     "x1": 11.98,
+     "x2": 14.38,
+     "low": 0.1,
+     "high": 2.3,
+     "color": "#8a6a5a",
+     "out": 0.06
+    },
+    {
+     "kind": "piece",
+     "outline": [
+      [11.68, -0.9],
+      [14.68, -0.9],
+      [14.68, 0.0],
+      [11.68, 0.0]
+     ],
+     "low": 2.4,
+     "high": 2.65,
+     "color": "#5d5a58"
+    }
+   ]
+  },
+  {
+   "a": [-39.8147857, -73.2584938],
+   "b": [-39.8148447, -73.2583206],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 6.4,
+     "x2": 9.78,
+     "low": 3.2,
+     "high": 4.7,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [4, 1]
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

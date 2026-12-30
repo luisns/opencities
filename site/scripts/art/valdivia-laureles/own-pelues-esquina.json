@@ -1,0 +1,155 @@
+{
+ "id": "own-pelues-esquina",
+ "name": "Old timber house on the corner of Los Laureles and Los Pelúes",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=1694743797805734",
+  "https://www.mapillary.com/app/?pKey=3845980349045833"
+ ],
+ "notes": "Read by eye from 360-degree street photos of April 2025 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.815752, -73.2561093],
+    [-39.8157849, -73.2560144],
+    [-39.8156865, -73.2559567],
+    [-39.8156536, -73.2560516]
+   ],
+   "low": 0,
+   "high": 3.5,
+   "color": "#86694a",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8157501, -73.2561159],
+    [-39.8157873, -73.2560082],
+    [-39.8156884, -73.2559502],
+    [-39.8156512, -73.2560579]
+   ],
+   "low": 3.28,
+   "high": 8,
+   "color": "#86694a",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 4.6,
+    "ridge": "long",
+    "roofColor": "#54504b"
+   }
+  },
+  {
+   "a": [-39.815752, -73.2561093],
+   "b": [-39.8157849, -73.2560144],
+   "items": [
+    {
+     "kind": "panel",
+     "x1": 0.0,
+     "x2": 8.89,
+     "low": 3.3,
+     "high": 3.6,
+     "color": "#6b4a36",
+     "out": 0.12
+    },
+    {
+     "kind": "window",
+     "x1": 1.2,
+     "x2": 2.8,
+     "low": 0.9,
+     "high": 2.9,
+     "glass": "#5d6a70",
+     "frame": "#6b4a36",
+     "edge": 0.12,
+     "out": 0,
+     "panes": [3, 3]
+    },
+    {
+     "kind": "window",
+     "x1": 5.99,
+     "x2": 7.59,
+     "low": 0.9,
+     "high": 2.9,
+     "glass": "#5d6a70",
+     "frame": "#6b4a36",
+     "edge": 0.12,
+     "out": 0,
+     "panes": [3, 3]
+    },
+    {
+     "kind": "panel",
+     "x1": 3.85,
+     "x2": 4.95,
+     "low": 0.1,
+     "high": 2.2,
+     "color": "#8a7a55",
+     "out": 0.07
+    },
+    {
+     "kind": "window",
+     "x1": 3.85,
+     "x2": 4.95,
+     "low": 2.35,
+     "high": 2.9,
+     "glass": "#5d6a70",
+     "frame": "#6b4a36",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "piece",
+     "outline": [
+      [3.35, -0.8],
+      [5.45, -0.8],
+      [5.45, 0.0],
+      [3.35, 0.0]
+     ],
+     "low": 2.15,
+     "high": 2.4,
+     "color": "#c88d80"
+    },
+    {
+     "kind": "window",
+     "x1": 3.35,
+     "x2": 5.15,
+     "low": 4.5,
+     "high": 5.8,
+     "glass": "#5d6a70",
+     "frame": "#6b4a36",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [3, 2]
+    }
+   ]
+  },
+  {
+   "a": [-39.8157849, -73.2560144],
+   "b": [-39.8156865, -73.2559567],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 2.0,
+     "x2": 3.4,
+     "low": 0.9,
+     "high": 2.7,
+     "glass": "#5d6a70",
+     "frame": "#6b4a36",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 2]
+    },
+    {
+     "kind": "window",
+     "x1": 7.0,
+     "x2": 8.4,
+     "low": 0.9,
+     "high": 2.7,
+     "glass": "#5d6a70",
+     "frame": "#6b4a36",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 2]
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

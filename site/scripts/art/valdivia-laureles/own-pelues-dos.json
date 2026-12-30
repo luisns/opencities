@@ -1,0 +1,150 @@
+{
+ "id": "own-pelues-dos",
+ "name": "Two black timber houses, Los Pelúes",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=1744590429805959",
+  "https://www.mapillary.com/app/?pKey=1866063100900786"
+ ],
+ "notes": "Read by eye from 360-degree street photos of April 2025 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.8155911, -73.2565461],
+    [-39.8156132, -73.256482],
+    [-39.8155394, -73.2564387],
+    [-39.8155173, -73.2565028]
+   ],
+   "low": 0,
+   "high": 3,
+   "color": "#3a3c40",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8155897, -73.256551],
+    [-39.8156151, -73.2564774],
+    [-39.8155409, -73.2564338],
+    [-39.8155154, -73.2565074]
+   ],
+   "low": 2.78,
+   "high": 7,
+   "color": "#3a3c40",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 4.1,
+    "ridge": "long",
+    "roofColor": "#8a5a48"
+   }
+  },
+  {
+   "outline": [
+    [-39.8155466, -73.256589],
+    [-39.8155665, -73.2565316],
+    [-39.8155009, -73.2564932],
+    [-39.815481, -73.2565505]
+   ],
+   "low": 0,
+   "high": 3.2,
+   "color": "#3a3c40",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8155458, -73.2565924],
+    [-39.8155711, -73.256519],
+    [-39.8155051, -73.2564802],
+    [-39.8154797, -73.2565536]
+   ],
+   "low": 2.98,
+   "high": 8.2,
+   "color": "#3a3c40",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 5.1,
+    "ridge": "long",
+    "roofColor": "#8a5a48"
+   }
+  },
+  {
+   "a": [-39.8155712, -73.2566034],
+   "b": [-39.8156132, -73.256482],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 7.58,
+     "x2": 9.38,
+     "low": 4.3,
+     "high": 5.5,
+     "glass": "#5d6a70",
+     "frame": "#a4583c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 6.28,
+     "x2": 7.48,
+     "low": 1.1,
+     "high": 2.2,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [3, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 9.98,
+     "x2": 11.08,
+     "low": 1.1,
+     "high": 2.2,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [3, 1]
+    },
+    {
+     "kind": "panel",
+     "x1": 8.28,
+     "x2": 9.18,
+     "low": 0.1,
+     "high": 2.2,
+     "color": "#7a4630",
+     "out": 0.07
+    }
+   ]
+  },
+  {
+   "a": [-39.8155466, -73.256589],
+   "b": [-39.8155886, -73.2564676],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 2.0,
+     "x2": 4.0,
+     "low": 4.4,
+     "high": 5.4,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [3, 1]
+    }
+   ]
+  },
+  {
+   "outline": [
+    [-39.8155729, -73.2566044],
+    [-39.8155923, -73.2565481],
+    [-39.8155907, -73.2565471],
+    [-39.8155712, -73.2566034]
+   ],
+   "low": 0,
+   "high": 2,
+   "color": "#b9bbb8"
+  }
+ ],
+ "only": "game"
+}

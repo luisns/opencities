@@ -1,0 +1,255 @@
+{
+ "id": "own-pelues-hormigon",
+ "name": "Narrow concrete house, Los Pelúes",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=1866063100900786",
+  "https://www.mapillary.com/app/?pKey=1744590429805959"
+ ],
+ "notes": "Read by eye from 360-degree street photos of April 2025 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.815811, -73.2566365],
+    [-39.8157896, -73.2566983],
+    [-39.8159864, -73.2568137],
+    [-39.8160078, -73.2567519]
+   ],
+   "low": 0,
+   "high": 7.4,
+   "color": "#a9a9a2",
+   "finish": "concrete"
+  },
+  {
+   "outline": [
+    [-39.8158113, -73.2566347],
+    [-39.8157888, -73.2566998],
+    [-39.8159861, -73.2568155],
+    [-39.8160086, -73.2567504]
+   ],
+   "low": 7.2299999999999995,
+   "high": 10.4,
+   "color": "#a9a9a2",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 3.05,
+    "ridge": "long",
+    "roofColor": "#6e7c7c"
+   }
+  },
+  {
+   "a": [-39.815811, -73.2566365],
+   "b": [-39.8157896, -73.2566983],
+   "items": [
+    {
+     "kind": "panel",
+     "x1": 2.49,
+     "x2": 3.48,
+     "low": 0.0,
+     "high": 8.6,
+     "color": "#c9b878",
+     "out": 0.06,
+     "finish": "stone"
+    },
+    {
+     "kind": "piece",
+     "outline": [
+      [-0.05, -0.35],
+      [0.3, -0.35],
+      [0.3, 0.0],
+      [-0.05, 0.0]
+     ],
+     "low": 0.0,
+     "high": 7.6,
+     "color": "#a9a9a2"
+    },
+    {
+     "kind": "piece",
+     "outline": [
+      [5.49, -0.35],
+      [5.84, -0.35],
+      [5.84, 0.0],
+      [5.49, 0.0]
+     ],
+     "low": 0.0,
+     "high": 7.6,
+     "color": "#a9a9a2"
+    },
+    {
+     "kind": "window",
+     "x1": 0.5,
+     "x2": 2.2,
+     "low": 3.6,
+     "high": 4.95,
+     "glass": "#5d6a70",
+     "frame": "#6a5a4c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [1, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 3.71,
+     "x2": 5.39,
+     "low": 3.6,
+     "high": 4.95,
+     "glass": "#5d6a70",
+     "frame": "#6a5a4c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 0.5,
+     "x2": 2.2,
+     "low": 6.2,
+     "high": 7.55,
+     "glass": "#5d6a70",
+     "frame": "#6a5a4c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [1, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 3.71,
+     "x2": 5.39,
+     "low": 6.2,
+     "high": 7.55,
+     "glass": "#5d6a70",
+     "frame": "#6a5a4c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    }
+   ]
+  },
+  {
+   "a": [-39.8160078, -73.2567519],
+   "b": [-39.815811, -73.2566365],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 2.0,
+     "x2": 3.6,
+     "low": 3.6,
+     "high": 4.9,
+     "glass": "#5d6a70",
+     "frame": "#6a5a4c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 2.0,
+     "x2": 3.6,
+     "low": 6.2,
+     "high": 7.5,
+     "glass": "#5d6a70",
+     "frame": "#6a5a4c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 6.4,
+     "x2": 8.0,
+     "low": 3.6,
+     "high": 4.9,
+     "glass": "#5d6a70",
+     "frame": "#6a5a4c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 6.4,
+     "x2": 8.0,
+     "low": 6.2,
+     "high": 7.5,
+     "glass": "#5d6a70",
+     "frame": "#6a5a4c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 10.8,
+     "x2": 12.4,
+     "low": 3.6,
+     "high": 4.9,
+     "glass": "#5d6a70",
+     "frame": "#6a5a4c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 10.8,
+     "x2": 12.4,
+     "low": 6.2,
+     "high": 7.5,
+     "glass": "#5d6a70",
+     "frame": "#6a5a4c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 15.2,
+     "x2": 16.8,
+     "low": 3.6,
+     "high": 4.9,
+     "glass": "#5d6a70",
+     "frame": "#6a5a4c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 15.2,
+     "x2": 16.8,
+     "low": 6.2,
+     "high": 7.5,
+     "glass": "#5d6a70",
+     "frame": "#6a5a4c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 19.6,
+     "x2": 21.2,
+     "low": 3.6,
+     "high": 4.9,
+     "glass": "#5d6a70",
+     "frame": "#6a5a4c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 19.6,
+     "x2": 21.2,
+     "low": 6.2,
+     "high": 7.5,
+     "glass": "#5d6a70",
+     "frame": "#6a5a4c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

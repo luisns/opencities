@@ -1,0 +1,119 @@
+{
+ "id": "own-pelues-roja",
+ "name": "Red timber house, Los Pelúes",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=2927072090788769",
+  "https://www.mapillary.com/app/?pKey=918617283655139"
+ ],
+ "notes": "Read by eye from 360-degree street photos of April 2025 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.8159197, -73.2555436],
+    [-39.8159451, -73.2554636],
+    [-39.8158454, -73.2554099],
+    [-39.81582, -73.2554899]
+   ],
+   "low": 0,
+   "high": 3,
+   "color": "#6d3a2c",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8159218, -73.2555523],
+    [-39.8159513, -73.2554594],
+    [-39.8158433, -73.2554012],
+    [-39.8158138, -73.2554942]
+   ],
+   "low": 2.9,
+   "high": 5.9,
+   "color": "#6d3a2c",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 2.9,
+    "ridge": "long",
+    "roofColor": "#a23c38"
+   }
+  },
+  {
+   "a": [-39.8159197, -73.2555436],
+   "b": [-39.8159451, -73.2554636],
+   "items": [
+    {
+     "kind": "piece",
+     "outline": [
+      [1.0, -0.45],
+      [2.9, -0.45],
+      [2.9, 0.0],
+      [1.0, 0.0]
+     ],
+     "low": 0.8,
+     "high": 2.6,
+     "color": "#e3d28e"
+    },
+    {
+     "kind": "window",
+     "x1": 1.15,
+     "x2": 2.75,
+     "low": 1.1,
+     "high": 2.4,
+     "glass": "#5d6a70",
+     "frame": "#e3d28e",
+     "edge": 0.1,
+     "out": 0.46,
+     "panes": [3, 1]
+    },
+    {
+     "kind": "piece",
+     "outline": [
+      [4.6, -0.45],
+      [6.5, -0.45],
+      [6.5, 0.0],
+      [4.6, 0.0]
+     ],
+     "low": 0.8,
+     "high": 2.6,
+     "color": "#e3d28e"
+    },
+    {
+     "kind": "window",
+     "x1": 4.75,
+     "x2": 6.35,
+     "low": 1.1,
+     "high": 2.4,
+     "glass": "#5d6a70",
+     "frame": "#e3d28e",
+     "edge": 0.1,
+     "out": 0.46,
+     "panes": [3, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 1.9,
+     "x2": 3.2,
+     "low": 3.5,
+     "high": 4.5,
+     "glass": "#5d6a70",
+     "frame": "#e3d28e",
+     "edge": 0.1,
+     "out": 0.55,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 4.1,
+     "x2": 5.4,
+     "low": 3.5,
+     "high": 4.5,
+     "glass": "#5d6a70",
+     "frame": "#e3d28e",
+     "edge": 0.1,
+     "out": 0.55,
+     "panes": [2, 1]
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

@@ -1,0 +1,145 @@
+{
+ "id": "own-pelues-chimenea",
+ "name": "White house with a tall chimney, Los Pelúes",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=1214406763420969",
+  "https://www.mapillary.com/app/?pKey=993720076247736"
+ ],
+ "notes": "Read by eye from 360-degree street photos of April 2025 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.8152144, -73.2583321],
+    [-39.8151845, -73.2584198],
+    [-39.8152831, -73.2584768],
+    [-39.815313, -73.2583891]
+   ],
+   "low": 0,
+   "high": 2.9,
+   "color": "#e6e4dc",
+   "finish": "plaster"
+  },
+  {
+   "outline": [
+    [-39.8152104, -73.2583208],
+    [-39.8151746, -73.2584256],
+    [-39.8152831, -73.2584883],
+    [-39.8153189, -73.2583835]
+   ],
+   "low": 2.8,
+   "high": 4.4,
+   "color": "#55575a",
+   "look": {
+    "roof": "pointed",
+    "roofHeight": 1.35,
+    "roofColor": "#55575a"
+   }
+  },
+  {
+   "outline": [
+    [-39.8152206, -73.25836],
+    [-39.8152067, -73.2584007],
+    [-39.8152593, -73.2584311],
+    [-39.8152732, -73.2583904]
+   ],
+   "low": 3.3,
+   "high": 4.5,
+   "color": "#55575a",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8152208, -73.2583557],
+    [-39.8152044, -73.2584038],
+    [-39.8152583, -73.258435],
+    [-39.8152747, -73.2583868]
+   ],
+   "low": 4.28,
+   "high": 5.5,
+   "color": "#e6e4dc",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 1.1,
+    "ridge": "long",
+    "roofColor": "#55575a"
+   }
+  },
+  {
+   "outline": [
+    [-39.8152175, -73.2584209],
+    [-39.8152143, -73.2584306],
+    [-39.8152217, -73.2584348],
+    [-39.8152249, -73.2584252]
+   ],
+   "low": 2.8,
+   "high": 6.2,
+   "color": "#e6e4dc",
+   "finish": "plaster"
+  },
+  {
+   "outline": [
+    [-39.8152171, -73.2584194],
+    [-39.8152131, -73.2584312],
+    [-39.8152221, -73.2584364],
+    [-39.8152261, -73.2584246]
+   ],
+   "low": 6.2,
+   "high": 6.35,
+   "color": "#3a3a3c"
+  },
+  {
+   "a": [-39.8152144, -73.2583321],
+   "b": [-39.8151845, -73.2584198],
+   "items": [
+    {
+     "kind": "panel",
+     "x1": -0.7,
+     "x2": 9.09,
+     "low": 2.65,
+     "high": 2.95,
+     "color": "#e8e6df",
+     "out": 0.82
+    },
+    {
+     "kind": "glazing",
+     "x1": 0.3,
+     "x2": 3.6,
+     "low": 0.4,
+     "high": 2.5,
+     "color": "#a9b6b8",
+     "out": 0.08,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "glazing",
+     "x1": 4.6,
+     "x2": 7.6,
+     "low": 0.4,
+     "high": 2.5,
+     "color": "#7f8c8f",
+     "out": 0.08,
+     "panes": [4, 1]
+    }
+   ]
+  },
+  {
+   "a": [-39.8152275, -73.2583397],
+   "b": [-39.8151976, -73.2584274],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 2.5,
+     "x2": 5.1,
+     "low": 4.0,
+     "high": 4.75,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}
