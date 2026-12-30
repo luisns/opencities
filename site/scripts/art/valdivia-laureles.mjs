@@ -1,4 +1,4 @@
-// The houses on Avenida Los Laureles in Valdivia, a shop on Germán Saelzer and ten houses on Los Pelúes, that OpenStreetMap doesn't have. Run again after changing a file in valdivia-laureles/, or after `npm run new`.
+// The houses on Avenida Los Laureles in Valdivia, a shop on Germán Saelzer, ten houses on Los Pelúes, and a church and a house on Carampangue, that OpenStreetMap doesn't have. Run again after changing a file in valdivia-laureles/, or after `npm run new`.
 //   node site/scripts/art/valdivia-laureles.mjs OUT_FOLDER [places/cl/valdivia]
 // Each file in valdivia-laureles/ describes one house. The chapel and the pub have a point on OpenStreetMap, so each is a model of its own. The others share one, and each stands on the ground under it.
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -30,12 +30,14 @@ function whole(houses, at, detail) {
 }
 mkdirSync(out, { recursive: true });
 const NOTE = "Read by eye from 360-degree street photos by Transporte_DSS (October 2023) and SolutivaSistemas (April 2025) on Mapillary (CC BY-SA 4.0). Heights and depths are estimated, and sides that no photo shows are plain. Lettering is left out.";
-const only = (...ids) => all.filter((h) => ids.includes(h.id)), special = ["own-laureles-capilla", "own-laureles-301", "own-laureles-taller", "own-alerces-negra"];
+const only = (...ids) => all.filter((h) => ids.includes(h.id)), special = ["own-laureles-capilla", "own-laureles-301", "own-laureles-taller", "own-alerces-negra", "own-carampangue-trinidad", "own-carampangue-blanca"];
 for (const [id, building, name, houses] of [
   ["capilla-san-jose", "n5325535421", "Capilla San José", only(special[0])],
   ["el-tejazo", "n5246295349", "El Tejazo", only(special[1])],
   ["taller-instituto-aleman", "n1183468410", "Instituto Alemán Karl Anwandter", only(special[2])],
   ["tienda-german-saelzer", "w102339430", "Germán Saelzer", only(special[3])],
+  ["iglesia-la-trinidad", "w1012481073", "Iglesia La Trinidad", only(special[4])],
+  ["casa-de-los-postigos", "w223075080", "Carampangue", only(special[5])],
   ["casas-los-pelues", "w578237958", "Los Pelúes", all.filter((h) => h.id.startsWith("own-pelues-"))],
   ["casas-avenida-los-laureles", "w578237959", "Avenida Los Laureles", all.filter((h) => !special.includes(h.id) && !h.id.startsWith("own-pelues-"))],
 ]) {

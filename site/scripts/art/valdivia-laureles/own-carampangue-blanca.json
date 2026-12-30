@@ -1,0 +1,514 @@
+{
+ "id": "own-carampangue-blanca",
+ "name": "Casa blanca de los postigos en Carampangue",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=891750052316273",
+  "https://www.mapillary.com/app/?pKey=801783168358791"
+ ],
+ "notes": "Read by eye from 360-degree Mapillary street photos, mostly of October 2023, and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos, paintings and graffiti are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.8122062, -73.2439143],
+    [-39.8121957, -73.2439916],
+    [-39.8122754, -73.2440099],
+    [-39.8122859, -73.2439326]
+   ],
+   "low": 0,
+   "high": 7.4,
+   "color": "#ebe7dd",
+   "finish": "plaster",
+   "look": {
+    "roof": "slope",
+    "roofHeight": 0.8,
+    "slopeToward": 100,
+    "roofColor": "#a8968a"
+   }
+  },
+  {
+   "outline": [
+    [-39.8121957, -73.2439916],
+    [-39.81219, -73.2440337],
+    [-39.8122697, -73.2440521],
+    [-39.8122754, -73.2440099]
+   ],
+   "low": 0,
+   "high": 4.9,
+   "color": "#ebe7dd",
+   "finish": "plaster",
+   "look": {
+    "roof": "slope",
+    "roofHeight": 0.5,
+    "slopeToward": 100,
+    "roofColor": "#a8968a"
+   }
+  },
+  {
+   "outline": [
+    [-39.8121944, -73.2439913],
+    [-39.8121885, -73.2440346],
+    [-39.8121907, -73.2440351],
+    [-39.8121966, -73.2439918]
+   ],
+   "low": 4.5,
+   "high": 4.7,
+   "color": "#f4f1e9"
+  },
+  {
+   "outline": [
+    [-39.812205, -73.2439129],
+    [-39.8121942, -73.2439924],
+    [-39.8121965, -73.2439929],
+    [-39.8122072, -73.2439134]
+   ],
+   "low": 6.55,
+   "high": 6.75,
+   "color": "#f4f1e9"
+  },
+  {
+   "a": [-39.8122062, -73.2439143],
+   "b": [-39.81219, -73.2440337],
+   "items": [
+    {
+     "kind": "panel",
+     "x1": 0.3,
+     "x2": 2.7,
+     "low": 0.05,
+     "high": 2.0,
+     "color": "#c98a72",
+     "out": 0.05
+    },
+    {
+     "kind": "panel",
+     "x1": 0.88,
+     "x2": 0.92,
+     "low": 0.05,
+     "high": 2.0,
+     "color": "#a76a55",
+     "out": 0.07
+    },
+    {
+     "kind": "panel",
+     "x1": 1.48,
+     "x2": 1.52,
+     "low": 0.05,
+     "high": 2.0,
+     "color": "#a76a55",
+     "out": 0.07
+    },
+    {
+     "kind": "panel",
+     "x1": 2.08,
+     "x2": 2.12,
+     "low": 0.05,
+     "high": 2.0,
+     "color": "#a76a55",
+     "out": 0.07
+    },
+    {
+     "kind": "panel",
+     "x1": 0.95,
+     "x2": 2.05,
+     "low": 2.7,
+     "high": 3.9,
+     "color": "#c98a72",
+     "out": 0.08
+    },
+    {
+     "kind": "panel",
+     "x1": 1.07,
+     "x2": 1.93,
+     "low": 2.78,
+     "high": 3.24,
+     "color": "#a98a2e",
+     "out": 0.1
+    },
+    {
+     "kind": "panel",
+     "x1": 1.1,
+     "x2": 1.16,
+     "low": 2.7,
+     "high": 3.9,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 1.29,
+     "x2": 1.35,
+     "low": 2.7,
+     "high": 3.9,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 1.47,
+     "x2": 1.53,
+     "low": 2.7,
+     "high": 3.9,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 1.65,
+     "x2": 1.71,
+     "low": 2.7,
+     "high": 3.9,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 1.84,
+     "x2": 1.9,
+     "low": 2.7,
+     "high": 3.9,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 4.65,
+     "x2": 5.95,
+     "low": 2.7,
+     "high": 4.0,
+     "color": "#c98a72",
+     "out": 0.08
+    },
+    {
+     "kind": "panel",
+     "x1": 4.77,
+     "x2": 5.83,
+     "low": 2.78,
+     "high": 3.29,
+     "color": "#a98a2e",
+     "out": 0.1
+    },
+    {
+     "kind": "panel",
+     "x1": 4.84,
+     "x2": 4.9,
+     "low": 2.7,
+     "high": 4.0,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 5.05,
+     "x2": 5.11,
+     "low": 2.7,
+     "high": 4.0,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 5.27,
+     "x2": 5.33,
+     "low": 2.7,
+     "high": 4.0,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 5.49,
+     "x2": 5.55,
+     "low": 2.7,
+     "high": 4.0,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 5.7,
+     "x2": 5.76,
+     "low": 2.7,
+     "high": 4.0,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 0.95,
+     "x2": 2.05,
+     "low": 5.0,
+     "high": 6.1,
+     "color": "#c98a72",
+     "out": 0.08
+    },
+    {
+     "kind": "panel",
+     "x1": 1.07,
+     "x2": 1.93,
+     "low": 5.08,
+     "high": 5.5,
+     "color": "#a98a2e",
+     "out": 0.1
+    },
+    {
+     "kind": "panel",
+     "x1": 1.1,
+     "x2": 1.16,
+     "low": 5.0,
+     "high": 6.1,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 1.29,
+     "x2": 1.35,
+     "low": 5.0,
+     "high": 6.1,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 1.47,
+     "x2": 1.53,
+     "low": 5.0,
+     "high": 6.1,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 1.65,
+     "x2": 1.71,
+     "low": 5.0,
+     "high": 6.1,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 1.84,
+     "x2": 1.9,
+     "low": 5.0,
+     "high": 6.1,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 4.55,
+     "x2": 5.85,
+     "low": 5.0,
+     "high": 6.1,
+     "color": "#c98a72",
+     "out": 0.08
+    },
+    {
+     "kind": "panel",
+     "x1": 4.67,
+     "x2": 5.73,
+     "low": 5.08,
+     "high": 5.5,
+     "color": "#a98a2e",
+     "out": 0.1
+    },
+    {
+     "kind": "panel",
+     "x1": 4.74,
+     "x2": 4.8,
+     "low": 5.0,
+     "high": 6.1,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 4.95,
+     "x2": 5.01,
+     "low": 5.0,
+     "high": 6.1,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 5.17,
+     "x2": 5.23,
+     "low": 5.0,
+     "high": 6.1,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 5.39,
+     "x2": 5.45,
+     "low": 5.0,
+     "high": 6.1,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 5.6,
+     "x2": 5.66,
+     "low": 5.0,
+     "high": 6.1,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 7.55,
+     "x2": 9.45,
+     "low": 2.9,
+     "high": 4.1,
+     "color": "#c98a72",
+     "out": 0.08
+    },
+    {
+     "kind": "panel",
+     "x1": 7.67,
+     "x2": 9.33,
+     "low": 2.98,
+     "high": 3.44,
+     "color": "#a98a2e",
+     "out": 0.1
+    },
+    {
+     "kind": "panel",
+     "x1": 7.84,
+     "x2": 7.9,
+     "low": 2.9,
+     "high": 4.1,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 8.15,
+     "x2": 8.21,
+     "low": 2.9,
+     "high": 4.1,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 8.47,
+     "x2": 8.53,
+     "low": 2.9,
+     "high": 4.1,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 8.79,
+     "x2": 8.85,
+     "low": 2.9,
+     "high": 4.1,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 9.1,
+     "x2": 9.16,
+     "low": 2.9,
+     "high": 4.1,
+     "color": "#a76a55",
+     "out": 0.12
+    },
+    {
+     "kind": "glazing",
+     "x1": 3.01,
+     "x2": 3.79,
+     "low": 5.49,
+     "high": 5.71,
+     "color": "#8c8f8a",
+     "out": 0.06
+    },
+    {
+     "kind": "glazing",
+     "x1": 3.09,
+     "x2": 3.71,
+     "low": 5.35,
+     "high": 5.85,
+     "color": "#8c8f8a",
+     "out": 0.06999999999999999
+    },
+    {
+     "kind": "glazing",
+     "x1": 3.2,
+     "x2": 3.6,
+     "low": 5.25,
+     "high": 5.95,
+     "color": "#8c8f8a",
+     "out": 0.08
+    },
+    {
+     "kind": "glazing",
+     "x1": 3.35,
+     "x2": 3.45,
+     "low": 5.2,
+     "high": 6.0,
+     "color": "#8c8f8a",
+     "out": 0.09
+    },
+    {
+     "kind": "panel",
+     "x1": 3.1,
+     "x2": 4.1,
+     "low": 0.2,
+     "high": 2.4,
+     "color": "#f6f4ee",
+     "out": 0.1
+    },
+    {
+     "kind": "panel",
+     "x1": 3.3,
+     "x2": 3.9,
+     "low": 0.4,
+     "high": 2.2,
+     "color": "#cfd3cf",
+     "out": 0.12
+    },
+    {
+     "kind": "piece",
+     "outline": [
+      [2.8, -0.35],
+      [4.4, -0.35],
+      [4.4, 0.0],
+      [2.8, 0.0]
+     ],
+     "low": 2.45,
+     "high": 2.6,
+     "color": "#f6f4ee"
+    },
+    {
+     "kind": "piece",
+     "outline": [
+      [3.0, -0.4],
+      [4.2, -0.4],
+      [4.2, 0.0],
+      [3.0, 0.0]
+     ],
+     "low": 0.0,
+     "high": 0.2,
+     "color": "#9a968c"
+    },
+    {
+     "kind": "panel",
+     "x1": 3.1,
+     "x2": 4.1,
+     "low": 3.0,
+     "high": 3.3,
+     "color": "#77604f",
+     "out": 0.05
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

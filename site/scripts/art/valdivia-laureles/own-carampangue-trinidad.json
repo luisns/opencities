@@ -1,0 +1,120 @@
+{
+ "id": "own-carampangue-trinidad",
+ "name": "Iglesia La Trinidad",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=1011994316561582",
+  "https://www.mapillary.com/app/?pKey=614333907316212"
+ ],
+ "notes": "Read by eye from 360-degree Mapillary street photos, mostly of October 2023, and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos, paintings and graffiti are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.8119809, -73.2442295],
+    [-39.8119927, -73.2441548],
+    [-39.8118906, -73.2441274],
+    [-39.8118787, -73.2442021]
+   ],
+   "low": 0,
+   "high": 4.6,
+   "color": "#b98f3c",
+   "finish": "plaster",
+   "look": {
+    "roofColor": "#77736a"
+   }
+  },
+  {
+   "outline": [
+    [-39.8120139, -73.2441604],
+    [-39.8120209, -73.2441157],
+    [-39.8119681, -73.2441015],
+    [-39.811961, -73.2441463]
+   ],
+   "low": 0,
+   "high": 8,
+   "color": "#b98f3c",
+   "finish": "plaster",
+   "look": {
+    "roof": "slope",
+    "roofHeight": 1.6,
+    "slopeToward": 102,
+    "roofColor": "#6d6a63"
+   }
+  },
+  {
+   "outline": [
+    [-39.811961, -73.2441463],
+    [-39.8119681, -73.2441015],
+    [-39.8118976, -73.2440826],
+    [-39.8118906, -73.2441274]
+   ],
+   "low": 0,
+   "high": 4.6,
+   "color": "#b98f3c",
+   "finish": "plaster",
+   "look": {
+    "roofColor": "#77736a"
+   }
+  },
+  {
+   "outline": [
+    [-39.8120035, -73.2442379],
+    [-39.8120156, -73.2441609],
+    [-39.8119874, -73.2441533],
+    [-39.8119753, -73.2442303]
+   ],
+   "low": 3.5,
+   "high": 4.6,
+   "color": "#c9c5b8",
+   "finish": "concrete"
+  },
+  {
+   "a": [-39.8120021, -73.2442351],
+   "b": [-39.8120209, -73.2441157],
+   "items": [
+    {
+     "kind": "panel",
+     "x1": 7.81,
+     "x2": 9.71,
+     "low": 0.1,
+     "high": 2.5,
+     "color": "#4a3024",
+     "out": 0.05
+    },
+    {
+     "kind": "panel",
+     "x1": 8.36,
+     "x2": 8.56,
+     "low": 3.9,
+     "high": 6.1,
+     "color": "#5b4526",
+     "out": 0.1
+    },
+    {
+     "kind": "panel",
+     "x1": 7.81,
+     "x2": 9.11,
+     "low": 5.2,
+     "high": 5.4,
+     "color": "#5b4526",
+     "out": 0.1
+    }
+   ]
+  },
+  {
+   "a": [-39.8119809, -73.2442295],
+   "b": [-39.8119927, -73.2441548],
+   "items": [
+    {
+     "kind": "panel",
+     "x1": 1.4,
+     "x2": 4.6,
+     "low": 0.1,
+     "high": 2.9,
+     "color": "#5d3d2c",
+     "out": 0.05
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}
