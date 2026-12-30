@@ -246,6 +246,18 @@
       "license": "MIT",
       "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/valdivia-walkway.mjs",
       "used": "The covered walkway along the poplar avenue of the Universidad Austral"
+    },
+    {
+      "name": "luisns",
+      "license": "MIT",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/valdivia-laureles.mjs",
+      "used": "Nineteen houses on Avenida Los Laureles that the map lacks"
+    },
+    {
+      "name": "luisns",
+      "license": "MIT",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/valdivia-laureles.mjs",
+      "used": "Shape of Capilla San José"
     }
   ]
 }

@@ -1,0 +1,134 @@
+{
+ "id": "own-laureles-casona",
+ "name": "Old timber house on Los Laureles",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=668753588546845",
+  "https://www.mapillary.com/app/?pKey=826100799009643"
+ ],
+ "notes": "Read by eye from 360-degree street photos of October 2023 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.8157692, -73.2560013],
+    [-39.8157, -73.2559651],
+    [-39.8156665, -73.2560737],
+    [-39.8157357, -73.2561099]
+   ],
+   "low": 0,
+   "high": 5.4,
+   "color": "#b08e58",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8157708, -73.2559971],
+    [-39.8157011, -73.2559606],
+    [-39.8156649, -73.2560779],
+    [-39.8157346, -73.2561144]
+   ],
+   "low": 5.18,
+   "high": 8.7,
+   "color": "#b08e58",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 3.4,
+    "ridge": "short",
+    "roofColor": "#7a4a3c"
+   }
+  },
+  {
+   "a": [-39.8157692, -73.2560013],
+   "b": [-39.8157, -73.2559651],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 2.3,
+     "x2": 3.75,
+     "low": 1.05,
+     "high": 3.05,
+     "glass": "#5d6a70",
+     "frame": "#74402f",
+     "edge": 0.13,
+     "out": 0,
+     "panes": [3, 4]
+    },
+    {
+     "kind": "window",
+     "x1": 5.6,
+     "x2": 7.05,
+     "low": 1.05,
+     "high": 3.05,
+     "glass": "#5d6a70",
+     "frame": "#74402f",
+     "edge": 0.13,
+     "out": 0,
+     "panes": [3, 4]
+    },
+    {
+     "kind": "panel",
+     "x1": 0.0,
+     "x2": 8.29,
+     "low": 0.0,
+     "high": 0.45,
+     "color": "#8b8478",
+     "out": 0.06
+    }
+   ]
+  },
+  {
+   "a": [-39.8157357, -73.2561099],
+   "b": [-39.8157692, -73.2560013],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 1.6,
+     "x2": 3.0,
+     "low": 1.05,
+     "high": 3.05,
+     "glass": "#5d6a70",
+     "frame": "#74402f",
+     "edge": 0.13,
+     "out": 0,
+     "panes": [3, 4]
+    },
+    {
+     "kind": "window",
+     "x1": 6.6,
+     "x2": 8.0,
+     "low": 1.05,
+     "high": 3.05,
+     "glass": "#5d6a70",
+     "frame": "#74402f",
+     "edge": 0.13,
+     "out": 0,
+     "panes": [3, 4]
+    },
+    {
+     "kind": "window",
+     "x1": 3.0,
+     "x2": 4.2,
+     "low": 4.6,
+     "high": 5.9,
+     "glass": "#5d6a70",
+     "frame": "#74402f",
+     "edge": 0.1,
+     "out": 0.05,
+     "panes": [2, 2]
+    },
+    {
+     "kind": "window",
+     "x1": 5.7,
+     "x2": 6.9,
+     "low": 4.6,
+     "high": 5.9,
+     "glass": "#5d6a70",
+     "frame": "#74402f",
+     "edge": 0.1,
+     "out": 0.05,
+     "panes": [2, 2]
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

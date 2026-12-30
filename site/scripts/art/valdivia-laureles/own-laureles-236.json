@@ -1,0 +1,178 @@
+{
+ "id": "own-laureles-236",
+ "name": "Brown timber house on Los Laureles",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=598828885597022",
+  "https://www.mapillary.com/app/?pKey=2044453825947317"
+ ],
+ "notes": "Read by eye from 360-degree street photos of October 2023 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.8150297, -73.2556531],
+    [-39.8149687, -73.2556158],
+    [-39.8149229, -73.255743],
+    [-39.8149838, -73.2557802]
+   ],
+   "low": 0,
+   "high": 3.9,
+   "color": "#6e3b2f",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8150347, -73.2556557],
+    [-39.814964, -73.2556125],
+    [-39.8149446, -73.2556661],
+    [-39.8150154, -73.2557094]
+   ],
+   "low": 3.73,
+   "high": 5.4,
+   "color": "#6e3b2f",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 1.55,
+    "ridge": "short",
+    "roofColor": "#5b3a31"
+   }
+  },
+  {
+   "outline": [
+    [-39.8150141, -73.2557018],
+    [-39.8149393, -73.255656],
+    [-39.8149107, -73.2557355],
+    [-39.8149855, -73.2557812]
+   ],
+   "low": 3.8,
+   "high": 6.8,
+   "color": "#a7543f",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8150191, -73.2557044],
+    [-39.8149346, -73.2556527],
+    [-39.8149057, -73.2557328],
+    [-39.8149902, -73.2557845]
+   ],
+   "low": 6.58,
+   "high": 8.3,
+   "color": "#a7543f",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 1.6,
+    "ridge": "short",
+    "roofColor": "#5b3a31"
+   }
+  },
+  {
+   "a": [-39.8150297, -73.2556531],
+   "b": [-39.8149687, -73.2556158],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 1.0,
+     "x2": 1.9,
+     "low": 0.7,
+     "high": 2.9,
+     "glass": "#8a8272",
+     "frame": "#8d5a44",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [1, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 2.1,
+     "x2": 3.0,
+     "low": 0.7,
+     "high": 2.9,
+     "glass": "#8a8272",
+     "frame": "#8d5a44",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [1, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 4.0,
+     "x2": 5.3,
+     "low": 0.7,
+     "high": 2.9,
+     "glass": "#8a8272",
+     "frame": "#8d5a44",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [1, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 5.6,
+     "x2": 6.9,
+     "low": 0.7,
+     "high": 2.9,
+     "glass": "#8a8272",
+     "frame": "#8d5a44",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [1, 1]
+    },
+    {
+     "kind": "piece",
+     "outline": [
+      [7.49, 1.0],
+      [11.29, 1.0],
+      [11.29, 1.2],
+      [7.49, 1.2]
+     ],
+     "low": 0.0,
+     "high": 2.6,
+     "color": "#4a332c"
+    },
+    {
+     "kind": "piece",
+     "outline": [
+      [7.49, 0.6],
+      [11.39, 0.6],
+      [11.39, 5.0],
+      [7.49, 5.0]
+     ],
+     "low": 2.6,
+     "high": 2.85,
+     "color": "#5b3a31"
+    }
+   ]
+  },
+  {
+   "a": [-39.8150125, -73.2557008],
+   "b": [-39.8149515, -73.2556635],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 4.2,
+     "x2": 5.9,
+     "low": 4.8,
+     "high": 6.0,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 6.6,
+     "x2": 8.3,
+     "low": 4.8,
+     "high": 6.0,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

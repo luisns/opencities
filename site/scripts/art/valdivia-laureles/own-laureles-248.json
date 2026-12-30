@@ -1,0 +1,101 @@
+{
+ "id": "own-laureles-248",
+ "name": "Blue house on Los Laureles",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=1539700366774373",
+  "https://www.mapillary.com/app/?pKey=1918046875248333"
+ ],
+ "notes": "Read by eye from 360-degree street photos of October 2023 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.8149297, -73.2555919],
+    [-39.8148549, -73.2555462],
+    [-39.8148205, -73.2556416],
+    [-39.8148953, -73.2556873]
+   ],
+   "low": 0,
+   "high": 3,
+   "color": "#2f9fca",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8149339, -73.2555941],
+    [-39.8148509, -73.2555434],
+    [-39.8148163, -73.2556394],
+    [-39.8148993, -73.2556901]
+   ],
+   "low": 2.83,
+   "high": 4.4,
+   "color": "#e8e6df",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 1.45,
+    "ridge": "short",
+    "roofColor": "#5a4a44"
+   }
+  },
+  {
+   "a": [-39.8149297, -73.2555919],
+   "b": [-39.8148549, -73.2555462],
+   "items": [
+    {
+     "kind": "panel",
+     "x1": 3.7,
+     "x2": 6.7,
+     "low": 0.0,
+     "high": 3.0,
+     "color": "#e8e6df",
+     "out": 0.1
+    },
+    {
+     "kind": "window",
+     "x1": 4.0,
+     "x2": 6.4,
+     "low": 0.9,
+     "high": 2.6,
+     "glass": "#5d6a70",
+     "frame": "#f4f3ef",
+     "edge": 0.1,
+     "out": 0.12,
+     "panes": [3, 2]
+    },
+    {
+     "kind": "panel",
+     "x1": 7.6,
+     "x2": 8.5,
+     "low": 0.1,
+     "high": 2.3,
+     "color": "#3a3536",
+     "out": 0.08
+    },
+    {
+     "kind": "piece",
+     "outline": [
+      [8.9, -1.4],
+      [9.1, -1.4],
+      [9.1, -1.2],
+      [8.9, -1.2]
+     ],
+     "low": 0.0,
+     "high": 2.9,
+     "color": "#e8e6df"
+    },
+    {
+     "kind": "piece",
+     "outline": [
+      [7.0, -1.5],
+      [9.6, -1.5],
+      [9.6, 0.0],
+      [7.0, 0.0]
+     ],
+     "low": 2.85,
+     "high": 3.05,
+     "color": "#e8e6df"
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

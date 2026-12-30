@@ -1,0 +1,223 @@
+{
+ "id": "own-laureles-taller",
+ "name": "Workshop of Instituto Alemán",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=354839703558090",
+  "https://www.mapillary.com/app/?pKey=1722333324948497"
+ ],
+ "notes": "Read by eye from 360-degree street photos of October 2023 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.8128795, -73.2534844],
+    [-39.8127898, -73.2533965],
+    [-39.8126924, -73.2535649],
+    [-39.8127821, -73.2536528]
+   ],
+   "low": 0,
+   "high": 5.5,
+   "color": "#a8ac96",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.812882, -73.253484],
+    [-39.8127894, -73.2533932],
+    [-39.8126899, -73.2535653],
+    [-39.8127825, -73.2536561]
+   ],
+   "low": 5.4,
+   "high": 7.2,
+   "color": "#a8ac96",
+   "look": {
+    "roof": "slope",
+    "roofHeight": 1.68,
+    "slopeToward": 217,
+    "roofColor": "#c4c7c0"
+   }
+  },
+  {
+   "a": [-39.8128795, -73.2534844],
+   "b": [-39.8127898, -73.2533965],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 8.9,
+     "x2": 11.6,
+     "low": 0.8,
+     "high": 3.1,
+     "glass": "#4a3a3c",
+     "frame": "#e6e4dc",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [3, 2]
+    },
+    {
+     "kind": "panel",
+     "x1": 0.0,
+     "x2": 12.49,
+     "low": 0.0,
+     "high": 0.35,
+     "color": "#8b8d80",
+     "out": 0.05
+    }
+   ]
+  },
+  {
+   "a": [-39.8127821, -73.2536528],
+   "b": [-39.8128795, -73.2534844],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 1.0,
+     "x2": 3.2,
+     "low": 1.1,
+     "high": 3.2,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 2]
+    },
+    {
+     "kind": "window",
+     "x1": 3.8,
+     "x2": 6.0,
+     "low": 1.1,
+     "high": 3.2,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 2]
+    },
+    {
+     "kind": "window",
+     "x1": 6.6,
+     "x2": 8.8,
+     "low": 1.1,
+     "high": 3.2,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 2]
+    },
+    {
+     "kind": "window",
+     "x1": 9.4,
+     "x2": 11.6,
+     "low": 1.1,
+     "high": 3.2,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 2]
+    },
+    {
+     "kind": "window",
+     "x1": 12.2,
+     "x2": 14.4,
+     "low": 1.1,
+     "high": 3.2,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 2]
+    },
+    {
+     "kind": "window",
+     "x1": 15.0,
+     "x2": 17.2,
+     "low": 1.1,
+     "high": 3.2,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 2]
+    }
+   ]
+  },
+  {
+   "outline": [
+    [-39.8127936, -73.2533782],
+    [-39.8127548, -73.2533402],
+    [-39.8127034, -73.2534291],
+    [-39.8127422, -73.2534671]
+   ],
+   "low": 3.3,
+   "high": 3.5,
+   "color": "#dfe3e2"
+  },
+  {
+   "outline": [
+    [-39.8127911, -73.2533787],
+    [-39.81279, -73.2533776],
+    [-39.8127892, -73.2533791],
+    [-39.8127903, -73.2533801]
+   ],
+   "low": 0,
+   "high": 3.3,
+   "color": "#e9ebea"
+  },
+  {
+   "outline": [
+    [-39.8127678, -73.2534189],
+    [-39.8127667, -73.2534179],
+    [-39.8127659, -73.2534193],
+    [-39.812767, -73.2534203]
+   ],
+   "low": 0,
+   "high": 3.3,
+   "color": "#e9ebea"
+  },
+  {
+   "outline": [
+    [-39.8127429, -73.2534619],
+    [-39.8127419, -73.2534609],
+    [-39.812741, -73.2534623],
+    [-39.8127421, -73.2534634]
+   ],
+   "low": 0,
+   "high": 3.3,
+   "color": "#e9ebea"
+  },
+  {
+   "outline": [
+    [-39.8127559, -73.2533442],
+    [-39.8127548, -73.2533431],
+    [-39.812754, -73.2533445],
+    [-39.8127551, -73.2533456]
+   ],
+   "low": 0,
+   "high": 3.3,
+   "color": "#e9ebea"
+  },
+  {
+   "outline": [
+    [-39.8127326, -73.2533844],
+    [-39.8127315, -73.2533834],
+    [-39.8127307, -73.2533848],
+    [-39.8127318, -73.2533858]
+   ],
+   "low": 0,
+   "high": 3.3,
+   "color": "#e9ebea"
+  },
+  {
+   "outline": [
+    [-39.8127077, -73.2534274],
+    [-39.8127066, -73.2534264],
+    [-39.8127058, -73.2534278],
+    [-39.8127069, -73.2534288]
+   ],
+   "low": 0,
+   "high": 3.3,
+   "color": "#e9ebea"
+  }
+ ],
+ "only": "game"
+}

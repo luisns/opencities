@@ -1,0 +1,106 @@
+{
+ "id": "own-laureles-32",
+ "name": "Green house on Los Laureles",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=871869457261199",
+  "https://www.mapillary.com/app/?pKey=285755074403104"
+ ],
+ "notes": "Read by eye from 360-degree street photos of October 2023 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.8166797, -73.2566121],
+    [-39.8165964, -73.2565506],
+    [-39.8165564, -73.2566423],
+    [-39.8166398, -73.2567038]
+   ],
+   "low": 0,
+   "high": 3.3,
+   "color": "#3f8f76",
+   "finish": "plaster"
+  },
+  {
+   "outline": [
+    [-39.8166845, -73.2566153],
+    [-39.8165918, -73.2565468],
+    [-39.8165516, -73.2566391],
+    [-39.8166443, -73.2567076]
+   ],
+   "low": 3.08,
+   "high": 4.9,
+   "color": "#bd8950",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 1.7,
+    "ridge": "short",
+    "roofColor": "#8f9092"
+   }
+  },
+  {
+   "outline": [
+    [-39.8166502, -73.2566371],
+    [-39.8165747, -73.2565813],
+    [-39.8165505, -73.2566369],
+    [-39.816626, -73.2566927]
+   ],
+   "low": 3.88,
+   "high": 5.7,
+   "color": "#bd8950",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 1.7,
+    "ridge": "short",
+    "roofColor": "#8f9092"
+   }
+  },
+  {
+   "a": [-39.8166797, -73.2566121],
+   "b": [-39.8165964, -73.2565506],
+   "items": [
+    {
+     "kind": "panel",
+     "x1": 0.0,
+     "x2": 10.65,
+     "low": 2.75,
+     "high": 3.3,
+     "color": "#bd8950",
+     "out": 0.08
+    },
+    {
+     "kind": "window",
+     "x1": 0.9,
+     "x2": 4.2,
+     "low": 0.75,
+     "high": 2.6,
+     "glass": "#5d6a70",
+     "frame": "#5a4032",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [4, 1]
+    },
+    {
+     "kind": "panel",
+     "x1": 4.9,
+     "x2": 5.9,
+     "low": 0.1,
+     "high": 2.35,
+     "color": "#b97f3d",
+     "out": 0.07
+    },
+    {
+     "kind": "window",
+     "x1": 6.4,
+     "x2": 8.8,
+     "low": 0.7,
+     "high": 2.6,
+     "glass": "#5d6a70",
+     "frame": "#33363a",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

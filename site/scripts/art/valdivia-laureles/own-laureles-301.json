@@ -1,0 +1,246 @@
+{
+ "id": "own-laureles-301",
+ "name": "Dark timber pub on Los Laureles",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=270857825917934",
+  "https://www.mapillary.com/app/?pKey=645508224081623"
+ ],
+ "notes": "Read by eye from 360-degree street photos of October 2023 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.8145117, -73.2553],
+    [-39.81438, -73.255225],
+    [-39.8143295, -73.2553751],
+    [-39.8144612, -73.2554502]
+   ],
+   "low": 0,
+   "high": 3.4,
+   "color": "#2f3334",
+   "finish": "boards",
+   "look": {
+    "roofColor": "#4b4d4c"
+   }
+  },
+  {
+   "outline": [
+    [-39.8145002, -73.2553165],
+    [-39.8143735, -73.2552443],
+    [-39.8143295, -73.2553751],
+    [-39.8144562, -73.2554473]
+   ],
+   "low": 3.4,
+   "high": 6.4,
+   "color": "#2f3334",
+   "finish": "boards",
+   "look": {
+    "roofColor": "#4b4d4c"
+   }
+  },
+  {
+   "outline": [
+    [-39.8145045, -73.2553125],
+    [-39.8143753, -73.2552389],
+    [-39.8143284, -73.2553783],
+    [-39.8144576, -73.255452]
+   ],
+   "low": 6.4,
+   "high": 6.65,
+   "color": "#1f2122",
+   "look": {
+    "roofColor": "#4b4d4c"
+   }
+  },
+  {
+   "outline": [
+    [-39.8144755, -73.2552909],
+    [-39.8144697, -73.2552876],
+    [-39.8144636, -73.2553058],
+    [-39.8144693, -73.2553091]
+   ],
+   "low": 3.4,
+   "high": 9.3,
+   "color": "#1f2122"
+  },
+  {
+   "outline": [
+    [-39.8145207, -73.2552847],
+    [-39.8144474, -73.2552429],
+    [-39.8144348, -73.2552805],
+    [-39.8145081, -73.2553223]
+   ],
+   "low": 3.1,
+   "high": 3.35,
+   "color": "#5d5a52"
+  },
+  {
+   "outline": [
+    [-39.8145189, -73.2552961],
+    [-39.8144703, -73.2552684],
+    [-39.8144571, -73.2553076],
+    [-39.8145057, -73.2553353]
+   ],
+   "low": 3.28,
+   "high": 5,
+   "color": "#2f3334",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 1.6,
+    "ridge": "short",
+    "roofColor": "#4b4d4c"
+   }
+  },
+  {
+   "outline": [
+    [-39.8145154, -73.255283],
+    [-39.8145138, -73.255282],
+    [-39.814513, -73.2552842],
+    [-39.8145147, -73.2552851]
+   ],
+   "low": 0,
+   "high": 3.1,
+   "color": "#2a2523"
+  },
+  {
+   "outline": [
+    [-39.8144874, -73.255267],
+    [-39.8144858, -73.2552661],
+    [-39.814485, -73.2552682],
+    [-39.8144867, -73.2552692]
+   ],
+   "low": 0,
+   "high": 3.1,
+   "color": "#2a2523"
+  },
+  {
+   "outline": [
+    [-39.8144512, -73.2552464],
+    [-39.8144495, -73.2552454],
+    [-39.8144488, -73.2552476],
+    [-39.8144504, -73.2552485]
+   ],
+   "low": 0,
+   "high": 3.1,
+   "color": "#2a2523"
+  },
+  {
+   "a": [-39.8145117, -73.2553],
+   "b": [-39.81438, -73.255225],
+   "items": [
+    {
+     "kind": "glazing",
+     "x1": 1.0,
+     "x2": 3.4,
+     "low": 0.4,
+     "high": 2.7,
+     "color": "#474b49",
+     "out": 0.05,
+     "panes": [3, 1]
+    },
+    {
+     "kind": "panel",
+     "x1": 4.6,
+     "x2": 5.8,
+     "low": 0.1,
+     "high": 2.5,
+     "color": "#4a3428",
+     "out": 0.08
+    },
+    {
+     "kind": "window",
+     "x1": 8.7,
+     "x2": 12.6,
+     "low": 1.0,
+     "high": 2.6,
+     "glass": "#5d6a70",
+     "frame": "#1f2122",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [6, 1]
+    },
+    {
+     "kind": "panel",
+     "x1": 13.0,
+     "x2": 16.0,
+     "low": 0.0,
+     "high": 2.9,
+     "color": "#7b4b35",
+     "out": 0.06
+    }
+   ]
+  },
+  {
+   "a": [-39.8145052, -73.2553193],
+   "b": [-39.8143735, -73.2552443],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 5.6,
+     "x2": 7.8,
+     "low": 4.3,
+     "high": 5.7,
+     "glass": "#5d6a70",
+     "frame": "#9a6a3e",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [3, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 9.2,
+     "x2": 11.4,
+     "low": 4.3,
+     "high": 5.7,
+     "glass": "#5d6a70",
+     "frame": "#9a6a3e",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [3, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 12.8,
+     "x2": 15.0,
+     "low": 4.3,
+     "high": 5.7,
+     "glass": "#5d6a70",
+     "frame": "#9a6a3e",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [3, 1]
+    }
+   ]
+  },
+  {
+   "a": [-39.8144612, -73.2554502],
+   "b": [-39.8145117, -73.2553],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 3.0,
+     "x2": 4.6,
+     "low": 1.2,
+     "high": 2.5,
+     "glass": "#5d6a70",
+     "frame": "#9a6a3e",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 7.0,
+     "x2": 8.6,
+     "low": 1.2,
+     "high": 2.5,
+     "glass": "#5d6a70",
+     "frame": "#9a6a3e",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

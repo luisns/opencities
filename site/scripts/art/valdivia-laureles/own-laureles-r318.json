@@ -1,0 +1,189 @@
+{
+ "id": "own-laureles-r318",
+ "name": "Brown double house, Los Laureles",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=275032668768525",
+  "https://www.mapillary.com/app/?pKey=1342302683160063"
+ ],
+ "notes": "Read by eye from 360-degree street photos of October 2023 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. A wall and trees hide its lower part.",
+ "parts": [
+  {
+   "outline": [
+    [-39.8143501, -73.2549027],
+    [-39.8144362, -73.2549531],
+    [-39.8144627, -73.2548762],
+    [-39.8143766, -73.2548258]
+   ],
+   "low": 0,
+   "high": 2.7,
+   "color": "#4f322b",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8143455, -73.2549103],
+    [-39.8144349, -73.2549626],
+    [-39.8144644, -73.2548772],
+    [-39.814375, -73.2548249]
+   ],
+   "low": 2.7,
+   "high": 5.6,
+   "color": "#4f322b",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8143438, -73.2549144],
+    [-39.8144336, -73.254967],
+    [-39.8144661, -73.2548731],
+    [-39.8143762, -73.2548205]
+   ],
+   "low": 5.38,
+   "high": 7,
+   "color": "#4f322b",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 1.5,
+    "ridge": "long",
+    "roofColor": "#c3c6c4"
+   }
+  },
+  {
+   "outline": [
+    [-39.8143449, -73.2549149],
+    [-39.8143843, -73.2549379],
+    [-39.8143987, -73.2548961],
+    [-39.8143593, -73.2548731]
+   ],
+   "low": 5.28,
+   "high": 6.9,
+   "color": "#4f322b",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 1.5,
+    "ridge": "short",
+    "roofColor": "#c3c6c4"
+   }
+  },
+  {
+   "outline": [
+    [-39.8143475, -73.254916],
+    [-39.8143819, -73.2549361],
+    [-39.8143836, -73.2549313],
+    [-39.8143491, -73.2549112]
+   ],
+   "low": 2.7,
+   "high": 5.45,
+   "color": "#4f322b",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8143933, -73.2549432],
+    [-39.8144327, -73.2549662],
+    [-39.8144471, -73.2549244],
+    [-39.8144077, -73.2549014]
+   ],
+   "low": 5.28,
+   "high": 6.9,
+   "color": "#4f322b",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 1.5,
+    "ridge": "short",
+    "roofColor": "#c3c6c4"
+   }
+  },
+  {
+   "outline": [
+    [-39.8143959, -73.2549443],
+    [-39.8144303, -73.2549644],
+    [-39.814432, -73.2549596],
+    [-39.8143975, -73.2549395]
+   ],
+   "low": 2.7,
+   "high": 5.45,
+   "color": "#4f322b",
+   "finish": "boards"
+  },
+  {
+   "a": [-39.8143442, -73.2549141],
+   "b": [-39.8144336, -73.2549664],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 1.6,
+     "x2": 3.3,
+     "low": 3.7,
+     "high": 5.1,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 7.5,
+     "x2": 9.2,
+     "low": 3.7,
+     "high": 5.1,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    }
+   ]
+  },
+  {
+   "a": [-39.8143484, -73.2549018],
+   "b": [-39.8144378, -73.2549541],
+   "items": [
+    {
+     "kind": "panel",
+     "x1": 4.6,
+     "x2": 5.6,
+     "low": 0.1,
+     "high": 2.2,
+     "color": "#2b2422",
+     "out": 0.06
+    },
+    {
+     "kind": "window",
+     "x1": 2.0,
+     "x2": 3.6,
+     "low": 1.0,
+     "high": 2.2,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "panel",
+     "x1": 4.9,
+     "x2": 5.9,
+     "low": 0.1,
+     "high": 2.2,
+     "color": "#2b2422",
+     "out": 0.06
+    },
+    {
+     "kind": "window",
+     "x1": 2.3,
+     "x2": 3.9,
+     "low": 1.0,
+     "high": 2.2,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

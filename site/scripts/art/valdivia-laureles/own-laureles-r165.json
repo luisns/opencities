@@ -1,0 +1,115 @@
+{
+ "id": "own-laureles-r165",
+ "name": "House with a metal roof, Los Laureles",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=1064381761242870",
+  "https://www.mapillary.com/app/?pKey=863324158245317"
+ ],
+ "notes": "Read by eye from 360-degree street photos of October 2023 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. A wall hides its lower part.",
+ "parts": [
+  {
+   "outline": [
+    [-39.8155954, -73.2555827],
+    [-39.8157204, -73.2556481],
+    [-39.815754, -73.2555394],
+    [-39.8156289, -73.255474]
+   ],
+   "low": 0,
+   "high": 2.9,
+   "color": "#38302c",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.815586, -73.2555879],
+    [-39.8157244, -73.2556603],
+    [-39.8157633, -73.2555342],
+    [-39.8156249, -73.2554618]
+   ],
+   "low": 2.8,
+   "high": 3.4,
+   "color": "#5e5c58",
+   "look": {
+    "roofColor": "#77766f"
+   }
+  },
+  {
+   "outline": [
+    [-39.8156031, -73.2555766],
+    [-39.8157181, -73.2556368],
+    [-39.8157463, -73.2555455],
+    [-39.8156312, -73.2554853]
+   ],
+   "low": 3.3,
+   "high": 5.4,
+   "color": "#dedcd4",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8156015, -73.2555808],
+    [-39.815717, -73.2556412],
+    [-39.8157479, -73.2555413],
+    [-39.8156323, -73.2554809]
+   ],
+   "low": 5.18,
+   "high": 8.3,
+   "color": "#dedcd4",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 3.0,
+    "ridge": "long",
+    "roofColor": "#96988f"
+   }
+  },
+  {
+   "a": [-39.8155954, -73.2555827],
+   "b": [-39.8157204, -73.2556481],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 2.0,
+     "x2": 4.0,
+     "low": 1.0,
+     "high": 2.2,
+     "glass": "#5d6a70",
+     "frame": "#6a5a4c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 10.0,
+     "x2": 12.0,
+     "low": 1.0,
+     "high": 2.2,
+     "glass": "#5d6a70",
+     "frame": "#6a5a4c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    }
+   ]
+  },
+  {
+   "a": [-39.8155981, -73.255574],
+   "b": [-39.8157231, -73.2556394],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 5.0,
+     "x2": 9.0,
+     "low": 4.1,
+     "high": 4.9,
+     "glass": "#5d6a70",
+     "frame": "#c9c8c0",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [5, 1]
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

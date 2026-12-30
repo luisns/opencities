@@ -1,0 +1,111 @@
+{
+ "id": "own-laureles-r185",
+ "name": "Old house with a rusty roof, Los Laureles",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=250195460879918",
+  "https://www.mapillary.com/app/?pKey=2197091723830292"
+ ],
+ "notes": "Read by eye from 360-degree street photos of October 2023 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.8154537, -73.2555337],
+    [-39.8155487, -73.2555834],
+    [-39.8155789, -73.2554857],
+    [-39.8154838, -73.255436]
+   ],
+   "low": 0,
+   "high": 2.9,
+   "color": "#5f2c27",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8154455, -73.2555446],
+    [-39.8155488, -73.2555987],
+    [-39.8155844, -73.2554835],
+    [-39.815481, -73.2554294]
+   ],
+   "low": 2.8,
+   "high": 3.4,
+   "color": "#7b5344",
+   "look": {
+    "roofColor": "#7b5344"
+   }
+  },
+  {
+   "outline": [
+    [-39.815456, -73.2555324],
+    [-39.8155477, -73.2555804],
+    [-39.8155765, -73.255487],
+    [-39.8154848, -73.255439]
+   ],
+   "low": 3.3,
+   "high": 5.2,
+   "color": "#75594c",
+   "look": {
+    "roofColor": "#75594c"
+   }
+  },
+  {
+   "outline": [
+    [-39.8154556, -73.2555329],
+    [-39.8155478, -73.2555811],
+    [-39.8155769, -73.2554866],
+    [-39.8154847, -73.2554383]
+   ],
+   "low": 4.9799999999999995,
+   "high": 7,
+   "color": "#75594c",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 1.9,
+    "ridge": "long",
+    "roofColor": "#75594c"
+   }
+  },
+  {
+   "a": [-39.8154537, -73.2555337],
+   "b": [-39.8155487, -73.2555834],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 1.0,
+     "x2": 2.4,
+     "low": 1.0,
+     "high": 2.2,
+     "glass": "#5d6a70",
+     "frame": "#8f4a40",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 2]
+    },
+    {
+     "kind": "window",
+     "x1": 4.6,
+     "x2": 6.0,
+     "low": 1.0,
+     "high": 2.2,
+     "glass": "#5d6a70",
+     "frame": "#8f4a40",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 2]
+    },
+    {
+     "kind": "window",
+     "x1": 8.0,
+     "x2": 9.4,
+     "low": 1.0,
+     "high": 2.2,
+     "glass": "#5d6a70",
+     "frame": "#8f4a40",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 2]
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

@@ -1,0 +1,215 @@
+{
+ "id": "own-laureles-185",
+ "name": "Black clinic on Los Laureles",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=350246744026558",
+  "https://www.mapillary.com/app/?pKey=305382628786975"
+ ],
+ "notes": "Read by eye from 360-degree street photos of October 2023 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.8154574, -73.255876],
+    [-39.8153866, -73.2558389],
+    [-39.8153296, -73.2560236],
+    [-39.8154004, -73.2560607]
+   ],
+   "low": 6.2,
+   "high": 7,
+   "color": "#292b2e",
+   "look": {
+    "roof": "slope",
+    "roofHeight": 0.68,
+    "slopeToward": 22,
+    "roofColor": "#55585a"
+   }
+  },
+  {
+   "outline": [
+    [-39.8154574, -73.255876],
+    [-39.8153866, -73.2558389],
+    [-39.8153296, -73.2560236],
+    [-39.8154004, -73.2560607]
+   ],
+   "low": 0,
+   "high": 6.3,
+   "color": "#292b2e",
+   "finish": "boards"
+  },
+  {
+   "a": [-39.8154574, -73.255876],
+   "b": [-39.8153866, -73.2558389],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 2.4,
+     "x2": 4.8,
+     "low": 1.0,
+     "high": 2.35,
+     "glass": "#b8bfbf",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 2.4,
+     "x2": 4.8,
+     "low": 3.9,
+     "high": 5.25,
+     "glass": "#b8bfbf",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "panel",
+     "x1": 6.0,
+     "x2": 7.0,
+     "low": 0.1,
+     "high": 2.3,
+     "color": "#b06a35",
+     "out": 0.07
+    },
+    {
+     "kind": "panel",
+     "x1": 5.8,
+     "x2": 7.1,
+     "low": 2.9,
+     "high": 4.9,
+     "color": "#4fa678",
+     "out": 0.08
+    }
+   ]
+  },
+  {
+   "a": [-39.8153866, -73.2558389],
+   "b": [-39.8153296, -73.2560236],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 1.0,
+     "x2": 3.0,
+     "low": 1.0,
+     "high": 2.35,
+     "glass": "#b8bfbf",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 1.0,
+     "x2": 3.0,
+     "low": 3.9,
+     "high": 5.25,
+     "glass": "#b8bfbf",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 4.2,
+     "x2": 6.2,
+     "low": 1.0,
+     "high": 2.35,
+     "glass": "#b8bfbf",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 4.2,
+     "x2": 6.2,
+     "low": 3.9,
+     "high": 5.25,
+     "glass": "#b8bfbf",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 7.4,
+     "x2": 9.4,
+     "low": 1.0,
+     "high": 2.35,
+     "glass": "#b8bfbf",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 7.4,
+     "x2": 9.4,
+     "low": 3.9,
+     "high": 5.25,
+     "glass": "#b8bfbf",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 10.6,
+     "x2": 12.6,
+     "low": 1.0,
+     "high": 2.35,
+     "glass": "#b8bfbf",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 10.6,
+     "x2": 12.6,
+     "low": 3.9,
+     "high": 5.25,
+     "glass": "#b8bfbf",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 13.8,
+     "x2": 15.8,
+     "low": 1.0,
+     "high": 2.35,
+     "glass": "#b8bfbf",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 13.8,
+     "x2": 15.8,
+     "low": 3.9,
+     "high": 5.25,
+     "glass": "#b8bfbf",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

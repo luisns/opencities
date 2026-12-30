@@ -1,0 +1,302 @@
+{
+ "id": "own-laureles-capilla",
+ "name": "Chapel on Los Laureles",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=3454740328171472",
+  "https://www.mapillary.com/app/?pKey=1543040896436312"
+ ],
+ "notes": "Read by eye from 360-degree street photos of October 2023 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.8151939, -73.2557535],
+    [-39.8151143, -73.2557048],
+    [-39.8150608, -73.2558531],
+    [-39.8151404, -73.2559018]
+   ],
+   "low": 0,
+   "high": 4.2,
+   "color": "#e9e0df",
+   "finish": "plaster"
+  },
+  {
+   "outline": [
+    [-39.815203, -73.2557586],
+    [-39.8151054, -73.255699],
+    [-39.8150517, -73.255848],
+    [-39.8151492, -73.2559076]
+   ],
+   "low": 3.9799999999999995,
+   "high": 8,
+   "color": "#7a868c",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 3.9,
+    "ridge": "long",
+    "roofColor": "#7d2b30"
+   }
+  },
+  {
+   "outline": [
+    [-39.8152314, -73.255779],
+    [-39.8151923, -73.2557551],
+    [-39.8151587, -73.2558484],
+    [-39.8151978, -73.2558722]
+   ],
+   "low": 3.4,
+   "high": 4.8,
+   "color": "#e9e0df",
+   "look": {
+    "roof": "slope",
+    "roofHeight": 1.28,
+    "slopeToward": 205,
+    "roofColor": "#7d2b30"
+   }
+  },
+  {
+   "outline": [
+    [-39.8152274, -73.2557817],
+    [-39.8151916, -73.2557598],
+    [-39.815161, -73.2558446],
+    [-39.8151969, -73.2558665]
+   ],
+   "low": 0,
+   "high": 3.5,
+   "color": "#e9e0df",
+   "finish": "plaster",
+   "look": {
+    "roofColor": "#7d2b30"
+   }
+  },
+  {
+   "a": [-39.8152297, -73.2557754],
+   "b": [-39.8151143, -73.2557048],
+   "items": [
+    {
+     "kind": "piece",
+     "outline": [
+      [4.4, -0.5],
+      [6.39, -0.5],
+      [6.39, 0.0],
+      [4.4, 0.0]
+     ],
+     "low": 0.0,
+     "high": 3.9,
+     "color": "#e9e0df"
+    },
+    {
+     "kind": "piece",
+     "outline": [
+      [12.19, -0.5],
+      [14.18, -0.5],
+      [14.18, 0.0],
+      [12.19, 0.0]
+     ],
+     "low": 0.0,
+     "high": 3.9,
+     "color": "#e9e0df"
+    },
+    {
+     "kind": "panel",
+     "x1": 5.15,
+     "x2": 5.27,
+     "low": 4.2,
+     "high": 5.27,
+     "color": "#e8e6df",
+     "out": 0.1
+    },
+    {
+     "kind": "panel",
+     "x1": 6.17,
+     "x2": 6.29,
+     "low": 4.2,
+     "high": 5.84,
+     "color": "#e8e6df",
+     "out": 0.1
+    },
+    {
+     "kind": "panel",
+     "x1": 7.19,
+     "x2": 7.31,
+     "low": 4.2,
+     "high": 6.41,
+     "color": "#e8e6df",
+     "out": 0.1
+    },
+    {
+     "kind": "panel",
+     "x1": 8.21,
+     "x2": 8.33,
+     "low": 4.2,
+     "high": 6.98,
+     "color": "#e8e6df",
+     "out": 0.1
+    },
+    {
+     "kind": "panel",
+     "x1": 9.23,
+     "x2": 9.35,
+     "low": 4.2,
+     "high": 7.55,
+     "color": "#e8e6df",
+     "out": 0.1
+    },
+    {
+     "kind": "panel",
+     "x1": 10.25,
+     "x2": 10.37,
+     "low": 4.2,
+     "high": 6.98,
+     "color": "#e8e6df",
+     "out": 0.1
+    },
+    {
+     "kind": "panel",
+     "x1": 11.27,
+     "x2": 11.39,
+     "low": 4.2,
+     "high": 6.41,
+     "color": "#e8e6df",
+     "out": 0.1
+    },
+    {
+     "kind": "panel",
+     "x1": 12.29,
+     "x2": 12.41,
+     "low": 4.2,
+     "high": 5.84,
+     "color": "#e8e6df",
+     "out": 0.1
+    },
+    {
+     "kind": "panel",
+     "x1": 13.31,
+     "x2": 13.43,
+     "low": 4.2,
+     "high": 5.27,
+     "color": "#e8e6df",
+     "out": 0.1
+    },
+    {
+     "kind": "panel",
+     "x1": 4.79,
+     "x2": 13.79,
+     "low": 4.05,
+     "high": 4.25,
+     "color": "#7d2b30",
+     "out": 0.12
+    },
+    {
+     "kind": "panel",
+     "x1": 8.29,
+     "x2": 10.29,
+     "low": 0.1,
+     "high": 2.7,
+     "color": "#b87a33",
+     "out": 0.08
+    },
+    {
+     "kind": "panel",
+     "x1": 9.26,
+     "x2": 9.32,
+     "low": 0.1,
+     "high": 2.7,
+     "color": "#7f4f1e",
+     "out": 0.1
+    },
+    {
+     "kind": "panel",
+     "x1": 8.19,
+     "x2": 10.39,
+     "low": 2.9,
+     "high": 3.35,
+     "color": "#5a4334",
+     "out": 0.1
+    },
+    {
+     "kind": "panel",
+     "x1": 6.99,
+     "x2": 7.69,
+     "low": 1.3,
+     "high": 2.4,
+     "color": "#6a2f2f",
+     "out": 0.08
+    }
+   ]
+  },
+  {
+   "a": [-39.8152274, -73.2557817],
+   "b": [-39.815112, -73.2557111],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 0.4,
+     "x2": 3.4,
+     "low": 1.2,
+     "high": 2.8,
+     "glass": "#5d6a70",
+     "frame": "#3a3d40",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [4, 2]
+    }
+   ]
+  },
+  {
+   "outline": [
+    [-39.815161, -73.255798],
+    [-39.8151589, -73.2557968],
+    [-39.8151578, -73.2557999],
+    [-39.8151598, -73.2558012]
+   ],
+   "low": 3.5,
+   "high": 10.3,
+   "color": "#f0efec"
+  },
+  {
+   "outline": [
+    [-39.8151496, -73.255791],
+    [-39.8151475, -73.2557898],
+    [-39.8151464, -73.255793],
+    [-39.8151484, -73.2557942]
+   ],
+   "low": 3.5,
+   "high": 10.3,
+   "color": "#f0efec"
+  },
+  {
+   "outline": [
+    [-39.815161, -73.255798],
+    [-39.8151475, -73.2557898],
+    [-39.8151464, -73.255793],
+    [-39.8151598, -73.2558012]
+   ],
+   "low": 10.2,
+   "high": 10.6,
+   "color": "#f0efec"
+  },
+  {
+   "outline": [
+    [-39.8151544, -73.2557953],
+    [-39.8151534, -73.2557947],
+    [-39.815153, -73.2557957],
+    [-39.815154, -73.2557963]
+   ],
+   "low": 10.6,
+   "high": 12.2,
+   "color": "#d8d8d4"
+  },
+  {
+   "outline": [
+    [-39.8151569, -73.2557968],
+    [-39.8151508, -73.2557931],
+    [-39.8151504, -73.2557941],
+    [-39.8151565, -73.2557979]
+   ],
+   "low": 11.5,
+   "high": 11.62,
+   "color": "#d8d8d4"
+  }
+ ],
+ "only": "game"
+}

@@ -1,0 +1,89 @@
+{
+ "id": "own-laureles-226",
+ "name": "Cream house on Los Laureles",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=642287891090462",
+  "https://www.mapillary.com/app/?pKey=126970933840402"
+ ],
+ "notes": "Read by eye from 360-degree street photos of October 2023 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.8151094, -73.2557018],
+    [-39.8150598, -73.2556715],
+    [-39.8150254, -73.2557668],
+    [-39.815075, -73.2557972]
+   ],
+   "low": 0,
+   "high": 3,
+   "color": "#dccfae",
+   "finish": "plaster"
+  },
+  {
+   "outline": [
+    [-39.8151144, -73.2557045],
+    [-39.815055, -73.2556682],
+    [-39.8150204, -73.2557642],
+    [-39.8150798, -73.2558005]
+   ],
+   "low": 2.83,
+   "high": 4.3,
+   "color": "#dccfae",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 1.35,
+    "ridge": "long",
+    "roofColor": "#a5563b"
+   }
+  },
+  {
+   "a": [-39.8151094, -73.2557018],
+   "b": [-39.8150598, -73.2556715],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 0.5,
+     "x2": 2.9,
+     "low": 0.7,
+     "high": 2.4,
+     "glass": "#5d6a70",
+     "frame": "#8c3d31",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [3, 2]
+    },
+    {
+     "kind": "panel",
+     "x1": 0.5,
+     "x2": 2.9,
+     "low": 0.2,
+     "high": 0.65,
+     "color": "#8c3d31",
+     "out": 0.05
+    },
+    {
+     "kind": "window",
+     "x1": 3.4,
+     "x2": 5.8,
+     "low": 0.7,
+     "high": 2.4,
+     "glass": "#5d6a70",
+     "frame": "#8c3d31",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [3, 2]
+    },
+    {
+     "kind": "panel",
+     "x1": 3.4,
+     "x2": 5.8,
+     "low": 0.2,
+     "high": 0.65,
+     "color": "#8c3d31",
+     "out": 0.05
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

@@ -1,0 +1,189 @@
+{
+ "id": "own-laureles-r333",
+ "name": "Brown double house, Los Laureles",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=617587990449493",
+  "https://www.mapillary.com/app/?pKey=1727686117707404"
+ ],
+ "notes": "Read by eye from 360-degree street photos of October 2023 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. A wall and trees hide its lower part.",
+ "parts": [
+  {
+   "outline": [
+    [-39.8142478, -73.2548308],
+    [-39.8143434, -73.2548982],
+    [-39.8143742, -73.2548241],
+    [-39.8142786, -73.2547567]
+   ],
+   "low": 0,
+   "high": 2.7,
+   "color": "#4f322b",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8142428, -73.2548379],
+    [-39.8143415, -73.2549075],
+    [-39.8143758, -73.2548252],
+    [-39.814277, -73.2547556]
+   ],
+   "low": 2.7,
+   "high": 5.6,
+   "color": "#4f322b",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8142408, -73.2548419],
+    [-39.8143401, -73.2549118],
+    [-39.8143777, -73.2548212],
+    [-39.8142785, -73.2547513]
+   ],
+   "low": 5.38,
+   "high": 7,
+   "color": "#4f322b",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 1.5,
+    "ridge": "long",
+    "roofColor": "#c3c6c4"
+   }
+  },
+  {
+   "outline": [
+    [-39.814242, -73.2548424],
+    [-39.8142799, -73.2548692],
+    [-39.8142967, -73.2548289],
+    [-39.8142587, -73.2548021]
+   ],
+   "low": 5.28,
+   "high": 6.9,
+   "color": "#4f322b",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 1.5,
+    "ridge": "short",
+    "roofColor": "#c3c6c4"
+   }
+  },
+  {
+   "outline": [
+    [-39.8142445, -73.2548438],
+    [-39.8142777, -73.2548672],
+    [-39.8142796, -73.2548625],
+    [-39.8142464, -73.2548391]
+   ],
+   "low": 2.7,
+   "high": 5.45,
+   "color": "#4f322b",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8143012, -73.2548841],
+    [-39.8143391, -73.2549109],
+    [-39.8143559, -73.2548706],
+    [-39.8143179, -73.2548439]
+   ],
+   "low": 5.28,
+   "high": 6.9,
+   "color": "#4f322b",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 1.5,
+    "ridge": "short",
+    "roofColor": "#c3c6c4"
+   }
+  },
+  {
+   "outline": [
+    [-39.8143037, -73.2548855],
+    [-39.8143369, -73.2549089],
+    [-39.8143388, -73.2549043],
+    [-39.8143056, -73.2548809]
+   ],
+   "low": 2.7,
+   "high": 5.45,
+   "color": "#4f322b",
+   "finish": "boards"
+  },
+  {
+   "a": [-39.8142413, -73.2548415],
+   "b": [-39.81434, -73.2549111],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 1.6,
+     "x2": 3.3,
+     "low": 3.7,
+     "high": 5.1,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 9.09,
+     "x2": 10.79,
+     "low": 3.7,
+     "high": 5.1,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    }
+   ]
+  },
+  {
+   "a": [-39.8142462, -73.2548297],
+   "b": [-39.814345, -73.2548993],
+   "items": [
+    {
+     "kind": "panel",
+     "x1": 4.6,
+     "x2": 5.6,
+     "low": 0.1,
+     "high": 2.2,
+     "color": "#2b2422",
+     "out": 0.06
+    },
+    {
+     "kind": "window",
+     "x1": 2.0,
+     "x2": 3.6,
+     "low": 1.0,
+     "high": 2.2,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "panel",
+     "x1": 6.49,
+     "x2": 7.49,
+     "low": 0.1,
+     "high": 2.2,
+     "color": "#2b2422",
+     "out": 0.06
+    },
+    {
+     "kind": "window",
+     "x1": 3.89,
+     "x2": 5.49,
+     "low": 1.0,
+     "high": 2.2,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

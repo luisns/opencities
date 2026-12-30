@@ -1,0 +1,183 @@
+{
+ "id": "own-laureles-168",
+ "name": "Café house on Los Laureles",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=3191023634535215",
+  "https://www.mapillary.com/app/?pKey=1037193367407287"
+ ],
+ "notes": "Read by eye from 360-degree street photos of October 2023 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.8156125, -73.2559193],
+    [-39.815525, -73.2558735],
+    [-39.8154915, -73.2559822],
+    [-39.815579, -73.256028]
+   ],
+   "low": 0,
+   "high": 4.1,
+   "color": "#33363a",
+   "finish": "boards"
+  },
+  {
+   "outline": [
+    [-39.8156141, -73.2559151],
+    [-39.8155261, -73.2558691],
+    [-39.8154899, -73.2559864],
+    [-39.8155779, -73.2560324]
+   ],
+   "low": 3.88,
+   "high": 7.6,
+   "color": "#33363a",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 3.6,
+    "ridge": "short",
+    "roofColor": "#7b4a3b"
+   }
+  },
+  {
+   "a": [-39.8156125, -73.2559193],
+   "b": [-39.815525, -73.2558735],
+   "items": [
+    {
+     "kind": "panel",
+     "x1": 5.7,
+     "x2": 10.49,
+     "low": 0.0,
+     "high": 4.1,
+     "color": "#7a4030",
+     "out": 0.07,
+     "finish": "boards"
+    },
+    {
+     "kind": "window",
+     "x1": 1.3,
+     "x2": 3.0,
+     "low": 1.1,
+     "high": 3.0,
+     "glass": "#5d6a70",
+     "frame": "#7d3b2a",
+     "edge": 0.13,
+     "out": 0,
+     "panes": [3, 4]
+    },
+    {
+     "kind": "window",
+     "x1": 7.0,
+     "x2": 8.7,
+     "low": 1.1,
+     "high": 3.0,
+     "glass": "#5d6a70",
+     "frame": "#7d3b2a",
+     "edge": 0.13,
+     "out": 0.08,
+     "panes": [3, 4]
+    },
+    {
+     "kind": "piece",
+     "outline": [
+      [3.9, -0.8],
+      [5.8, -0.8],
+      [5.8, 0.0],
+      [3.9, 0.0]
+     ],
+     "low": 0.0,
+     "high": 0.35,
+     "color": "#4c4f50"
+    },
+    {
+     "kind": "panel",
+     "x1": 4.1,
+     "x2": 5.6,
+     "low": 0.35,
+     "high": 2.7,
+     "color": "#8a452b",
+     "out": 0.1
+    },
+    {
+     "kind": "piece",
+     "outline": [
+      [3.7, -1.1],
+      [6.2, -1.1],
+      [6.2, 0.0],
+      [3.7, 0.0]
+     ],
+     "low": 2.75,
+     "high": 3.6,
+     "color": "#7e8487",
+     "look": {
+      "roof": "slope",
+      "roofHeight": 0.8,
+      "slopeToward": 112,
+      "roofColor": "#7e8487"
+     }
+    },
+    {
+     "kind": "piece",
+     "outline": [
+      [4.2, 1.2],
+      [6.6, 1.2],
+      [6.6, 4.0],
+      [4.2, 4.0]
+     ],
+     "low": 4.5,
+     "high": 6.3,
+     "color": "#33363a",
+     "look": {
+      "roofColor": "#6d6f70"
+     }
+    }
+   ]
+  },
+  {
+   "a": [-39.8156085, -73.2559324],
+   "b": [-39.815521, -73.2558866],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 4.6,
+     "x2": 5.35,
+     "low": 5.3,
+     "high": 6.0,
+     "glass": "#5d6a70",
+     "frame": "#8a6a4c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [1, 1]
+    },
+    {
+     "kind": "window",
+     "x1": 5.55,
+     "x2": 6.3,
+     "low": 5.3,
+     "high": 6.0,
+     "glass": "#5d6a70",
+     "frame": "#8a6a4c",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [1, 1]
+    }
+   ]
+  },
+  {
+   "a": [-39.815525, -73.2558735],
+   "b": [-39.8154915, -73.2559822],
+   "items": [
+    {
+     "kind": "window",
+     "x1": 4.4,
+     "x2": 5.6,
+     "low": 4.9,
+     "high": 6.1,
+     "glass": "#5d6a70",
+     "frame": "#a87a4a",
+     "edge": 0.1,
+     "out": 0.05,
+     "panes": [2, 2]
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}

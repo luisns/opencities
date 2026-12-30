@@ -1,0 +1,87 @@
+{
+ "id": "own-laureles-43",
+ "name": "Yellow house on Los Laureles",
+ "sources": [
+  "https://www.mapillary.com/app/?pKey=846909860236666",
+  "https://www.mapillary.com/app/?pKey=3185851528375752"
+ ],
+ "notes": "Read by eye from 360-degree street photos of October 2023 and placed by them, because OpenStreetMap doesn't have it. Heights are estimated from the photos, so they can be off by a meter or so. Sides that no photo shows are plain or repeat the visible one. Lettering, logos and murals are left out. Its spot is good to a meter or two, and how far back it reaches is an estimate. ",
+ "parts": [
+  {
+   "outline": [
+    [-39.8165914, -73.2565457],
+    [-39.8165404, -73.2564958],
+    [-39.8164809, -73.2565987],
+    [-39.8165319, -73.2566486]
+   ],
+   "low": 0,
+   "high": 3.1,
+   "color": "#d6bd70",
+   "finish": "plaster"
+  },
+  {
+   "outline": [
+    [-39.8165958, -73.2565496],
+    [-39.8165362, -73.2564913],
+    [-39.8164764, -73.2565947],
+    [-39.816536, -73.2566531]
+   ],
+   "low": 2.88,
+   "high": 5.4,
+   "color": "#5b4136",
+   "look": {
+    "roof": "gable",
+    "roofHeight": 2.4,
+    "ridge": "long",
+    "roofColor": "#7c6a5f"
+   }
+  },
+  {
+   "a": [-39.8165914, -73.2565457],
+   "b": [-39.8165404, -73.2564958],
+   "items": [
+    {
+     "kind": "panel",
+     "x1": 0.0,
+     "x2": 7.09,
+     "low": 2.7,
+     "high": 3.1,
+     "color": "#5b4136",
+     "out": 0.08
+    },
+    {
+     "kind": "panel",
+     "x1": 1.2,
+     "x2": 2.2,
+     "low": 0.1,
+     "high": 2.3,
+     "color": "#6a4a39",
+     "out": 0.06
+    },
+    {
+     "kind": "window",
+     "x1": 3.9,
+     "x2": 6.4,
+     "low": 0.8,
+     "high": 2.3,
+     "glass": "#5d6a70",
+     "frame": "#e8e6df",
+     "edge": 0.1,
+     "out": 0,
+     "panes": [2, 1]
+    },
+    {
+     "kind": "glazing",
+     "x1": 2.6,
+     "x2": 4.5,
+     "low": 3.3,
+     "high": 4.3,
+     "color": "#8fa0a5",
+     "out": 0.1,
+     "panes": [2, 1]
+    }
+   ]
+  }
+ ],
+ "only": "game"
+}
